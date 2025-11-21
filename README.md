@@ -67,15 +67,16 @@
 
 ### **9. Access**
 
-- Instance URL
-    - [text] https://dev317847.service-now.com/login.do?user_name=admin&sys_action=sysverb_login&user_password=*!1velv1LFTC
+- Personal Developer Instance (PDI) URL
+    - [PDI URL](https://dev317847.service-now.com/login.do?user_name=admin&sys_action=sysverb_login&user_password=*!1velv1LFTC)
 
 - Incident Management Dashboard URL
-    - [text](https://dev317847.service-now.com/now/platform-analytics-workspace/dashboards/params/edit/true/tab-sys-id/71f2e8d283117a10da1b9730ceaad354/sys-id/75f2a4d283117a10da1b9730ceaad381/__state__/b64~eyI5MjNhOTEzYjUzMmMwMTEwYWFiOWRkZWVmZjdiMTI0MyI6eyJsaXN0X2NvbnRyb2xsZXJfMyI6eyJfIjp7InF1ZXJ5Ijoic3RhdGU9N15HUk9VUEJZYXNzaWdubWVudF9ncm91cCJ9fX19)
+    - [Dashboard URL](https://dev317847.service-now.com/now/platform-analytics-workspace/dashboards/params/edit/true/tab-sys-id/71f2e8d283117a10da1b9730ceaad354/sys-id/75f2a4d283117a10da1b9730ceaad381/__state__/b64~eyI5MjNhOTEzYjUzMmMwMTEwYWFiOWRkZWVmZjdiMTI0MyI6eyJsaXN0X2NvbnRyb2xsZXJfMyI6eyJfIjp7InF1ZXJ5Ijoic3RhdGU9N15HUk9VUEJZYXNzaWdubWVudF9ncm91cCJ9fX19)
 
 ### **10. Incident Management Update Set XML file**
 
 - Contains all resources of Incident Management Update Set exorted as a single XML file.
+    - [Update Set URL](https://raw.githubusercontent.com/syafiquel/ServiceNowPDIPortfolio/refs/heads/main/incident_management_update_set.xml)
 
 ***
 
