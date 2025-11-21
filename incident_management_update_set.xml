@@ -1,0 +1,883 @@
+<?xml version="1.0" encoding="UTF-8"?><unload unload_date="2025-11-21 03:43:59">
+<sys_remote_update_set action="INSERT_OR_UPDATE">
+<application display_value="Global">global</application>
+<application_name>Global</application_name>
+<application_scope>global</application_scope>
+<application_version/>
+<collisions/>
+<commit_date/>
+<deleted/>
+<description>Complete incident management system with automation</description>
+<inserted/>
+<name>Portfolio #1 - Advanced Incident Management</name>
+<origin_sys_id/>
+<parent display_value=""/>
+<release_date>2025-11-21 03:03:13</release_date>
+<remote_base_update_set display_value=""/>
+<remote_parent_id/>
+<remote_sys_id>dad4211a83d57a10da1b9730ceaad3c8</remote_sys_id>
+<state>loaded</state>
+<summary/>
+<sys_class_name>sys_remote_update_set</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2025-11-21 03:43:58</sys_created_on>
+<sys_id>cdd8255a83197a10da1b9730ceaad33b</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2025-11-21 03:43:58</sys_updated_on>
+<update_set display_value=""/>
+<update_source display_value=""/>
+<updated/>
+</sys_remote_update_set>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>DELETE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_ux_screen_dad1205283117a10da1b9730ceaad306</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ux_screen"><sys_ux_screen action="DELETE"><active>true</active><app_config display_value="Advanced Dashboards">02dc36706f01011089060168e25b3691</app_config><description/><disable_auto_reflow>false</disable_auto_reflow><disable_interoperable>false</disable_interoperable><event_mappings/><macroponent/><macroponent_config>{}</macroponent_config><name>Incident Management Dashboard default</name><order>0</order><parent_macroponent display_value="UXR Base Experience Shell - Advanced">47bcb58553030110aab9ddeeff7b12c2</parent_macroponent><required_translations>[ ]</required_translations><rollback_screen/><screen_condition/><screen_type display_value="Incident Management Dashboard">d2d1ec1283117a10da1b9730ceaad3df</screen_type><sys_class_name>sys_ux_screen</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-11-20 22:33:51</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>dad1205283117a10da1b9730ceaad306</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Incident Management Dashboard default</sys_name><sys_overrides/><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sys_ux_screen_dad1205283117a10da1b9730ceaad306</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-11-20 22:33:51</sys_updated_on></sys_ux_screen><sys_translated_text action="delete_multiple" query="documentkey=dad1205283117a10da1b9730ceaad306"/></record_update>]]></payload>
+<payload_hash>1112714557</payload_hash>
+<remote_update_set display_value="Portfolio #1 - Advanced Incident Management">cdd8255a83197a10da1b9730ceaad33b</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2025-11-21 03:43:58</sys_created_on>
+<sys_id>01d8255a83197a10da1b9730ceaad341</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>19aa36addc50000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2025-11-21 03:43:58</sys_updated_on>
+<table/>
+<target_name>Incident Management Dashboard default</target_name>
+<type>UX Screen</type>
+<update_domain>global</update_domain>
+<update_guid>57c2a4d294117a106c5e14171e22296d</update_guid>
+<update_guid_history>57c2a4d294117a106c5e14171e22296d:1112714557,12d12052b0117a10584c3ae335ec2e0e:-1006017776,12d12052b0117a10584c3ae335ec2e0e:-1006017776</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_hub_flow_cfb004b9839d3610da1b9730ceaad32f</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update sys_domain="global" table="sys_hub_flow"&gt;&lt;sys_hub_flow action="INSERT_OR_UPDATE"&gt;&lt;access&gt;public&lt;/access&gt;&lt;acls/&gt;&lt;active&gt;true&lt;/active&gt;&lt;annotation/&gt;&lt;attributes&gt;browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,timeFromCreateToActivate=810000,viewActivatedIn=naturalLanguage&lt;/attributes&gt;&lt;authored_on_release_version&gt;28100&lt;/authored_on_release_version&gt;&lt;callable_by_client_api&gt;false&lt;/callable_by_client_api&gt;&lt;category/&gt;&lt;copied_from/&gt;&lt;copied_from_name/&gt;&lt;description&gt;Automatically categorize, assign, and notify on incident creation&lt;/description&gt;&lt;display_name_after_preview/&gt;&lt;flow_priority&gt;MEDIUM&lt;/flow_priority&gt;&lt;generation_source/&gt;&lt;internal_name&gt;incident_autoprocessing_workflow&lt;/internal_name&gt;&lt;label_cache&gt;[{"name":"Created_1.current","label":"Trigger - Record Created➛Incident Record","reference":"incident","reference_display":"Incident","type":"reference","base_type":"reference","usedInstances":{"37f96d94-cfae-4e9e-ab22-7afdba36159b":["record"],"0a4877d2-e8e1-4c38-a66a-e26227aa33b6":["record"]},"attributes":{}},{"name":"Created_1.current.caller_id.email","label":"Trigger - Record Created➛Incident Record➛Caller➛Email","reference":"","reference_display":"Email","type":"email","base_type":"email","parent_table_name":"sys_user","column_name":"email","usedInstances":{"0a4877d2-e8e1-4c38-a66a-e26227aa33b6":["ah_to"]}}]&lt;/label_cache&gt;&lt;master_snapshot&gt;c1d3483183dd3610da1b9730ceaad374&lt;/master_snapshot&gt;&lt;master_snapshot_digest/&gt;&lt;name&gt;Incident Auto-Processing Workflow&lt;/name&gt;&lt;natlang/&gt;&lt;outputs/&gt;&lt;pre_compiled&gt;false&lt;/pre_compiled&gt;&lt;remote_trigger_id&gt;c9d3483183dd3610da1b9730ceaad3c1&lt;/remote_trigger_id&gt;&lt;run_as&gt;user&lt;/run_as&gt;&lt;run_with_roles/&gt;&lt;sc_callable&gt;false&lt;/sc_callable&gt;&lt;show_draft_actions&gt;false&lt;/show_draft_actions&gt;&lt;show_triggered_flows&gt;false&lt;/show_triggered_flows&gt;&lt;status&gt;draft&lt;/status&gt;&lt;substatus/&gt;&lt;sys_class_name&gt;sys_hub_flow&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2025-11-19 06:52:13&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;cfb004b9839d3610da1b9730ceaad32f&lt;/sys_id&gt;&lt;sys_mod_count&gt;15&lt;/sys_mod_count&gt;&lt;sys_name&gt;Incident Auto-Processing Workflow&lt;/sys_name&gt;&lt;sys_overrides/&gt;&lt;sys_package display_value="Global" source="global"&gt;global&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Global"&gt;global&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_hub_flow_cfb004b9839d3610da1b9730ceaad32f&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2025-11-19 08:24:11&lt;/sys_updated_on&gt;&lt;type&gt;flow&lt;/type&gt;&lt;updation_source/&gt;&lt;version&gt;2&lt;/version&gt;&lt;version_record display_value="Created 2025-11-19 00:24:02"&gt;44c55c7583517610da1b9730ceaad322&lt;/version_record&gt;&lt;/sys_hub_flow&gt;&lt;sys_translated_text action="delete_multiple" query="documentkey=cfb004b9839d3610da1b9730ceaad32f"/&gt;&lt;sys_variable_value action="delete_multiple" query="document_key=cfb004b9839d3610da1b9730ceaad32f"/&gt;&lt;sys_flow_record_trigger action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;condition table="incident"&gt;^EQ&lt;item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/&gt;&lt;/condition&gt;&lt;name/&gt;&lt;on_delete&gt;false&lt;/on_delete&gt;&lt;on_insert&gt;true&lt;/on_insert&gt;&lt;on_update&gt;false&lt;/on_update&gt;&lt;published_version/&gt;&lt;run_flow_in&gt;background&lt;/run_flow_in&gt;&lt;run_on_extended&gt;false&lt;/run_on_extended&gt;&lt;run_when_setting&gt;both&lt;/run_when_setting&gt;&lt;run_when_user_list/&gt;&lt;run_when_user_setting&gt;any&lt;/run_when_user_setting&gt;&lt;sys_class_name&gt;sys_flow_record_trigger&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2025-11-19 07:05:44&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;c9d3483183dd3610da1b9730ceaad3c1&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_overrides/&gt;&lt;sys_scope display_value="Global"&gt;global&lt;/sys_scope&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2025-11-19 07:05:44&lt;/sys_updated_on&gt;&lt;table&gt;incident&lt;/table&gt;&lt;trigger_definition/&gt;&lt;/sys_flow_record_trigger&gt;&lt;sys_trigger_runner_mapping action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;data&gt;{"run_flow_in":"background","run_when_user_list":[],"run_when_setting":"both","run_when_user_setting":"any","run_on_extended":"false"}&lt;/data&gt;&lt;identifier&gt;cfb004b9839d3610da1b9730ceaad32f&lt;/identifier&gt;&lt;runner&gt;FDTriggerRunner&lt;/runner&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2025-11-19 07:05:44&lt;/sys_created_on&gt;&lt;sys_id&gt;85d3483183dd3610da1b9730ceaad3c3&lt;/sys_id&gt;&lt;sys_mod_count&gt;1&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2025-11-19 07:05:44&lt;/sys_updated_on&gt;&lt;trigger display_value=""&gt;c9d3483183dd3610da1b9730ceaad3c1&lt;/trigger&gt;&lt;/sys_trigger_runner_mapping&gt;&lt;sys_trigger_runner_mapping action="delete_multiple" query="identifier=cfb004b9839d3610da1b9730ceaad32f^sys_idNOT IN85d3483183dd3610da1b9730ceaad3c3"/&gt;&lt;sys_hub_flow_stage action="delete_multiple" query="flow=cfb004b9839d3610da1b9730ceaad32f"/&gt;&lt;sys_flow_cat_variable_model action="delete_multiple" query="id=cfb004b9839d3610da1b9730ceaad32f^sys_idNOT IN03b004b9839d3610da1b9730ceaad334"/&gt;&lt;sys_flow_cat_variable_model action="INSERT_OR_UPDATE"&gt;&lt;id&gt;cfb004b9839d3610da1b9730ceaad32f&lt;/id&gt;&lt;name&gt;Incident Auto-Processing Workflow&lt;/name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2025-11-19 06:52:13&lt;/sys_created_on&gt;&lt;sys_id&gt;03b004b9839d3610da1b9730ceaad334&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_scope/&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2025-11-19 06:52:13&lt;/sys_updated_on&gt;&lt;/sys_flow_cat_variable_model&gt;&lt;sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=03b004b9839d3610da1b9730ceaad334"/&gt;&lt;sys_hub_flow_input action="delete_multiple" query="model=cfb004b9839d3610da1b9730ceaad32f^sys_idNOT IN1bc0c4b9839d3610da1b9730ceaad329,57c0c4b9839d3610da1b9730ceaad3a5"/&gt;&lt;sys_hub_flow_input action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;array&gt;false&lt;/array&gt;&lt;array_denormalized&gt;false&lt;/array_denormalized&gt;&lt;attributes&gt;element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id,uiTypeLabel=Document ID&lt;/attributes&gt;&lt;audit&gt;false&lt;/audit&gt;&lt;calculation&gt;&lt;![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]&gt;&lt;/calculation&gt;&lt;choice/&gt;&lt;choice_field/&gt;&lt;choice_table/&gt;&lt;column_label/&gt;&lt;comments/&gt;&lt;create_roles/&gt;&lt;default_value/&gt;&lt;defaultsort/&gt;&lt;delete_roles/&gt;&lt;dependent&gt;table_name&lt;/dependent&gt;&lt;dependent_on_field&gt;table_name&lt;/dependent_on_field&gt;&lt;display&gt;false&lt;/display&gt;&lt;dynamic_creation&gt;false&lt;/dynamic_creation&gt;&lt;dynamic_creation_script/&gt;&lt;dynamic_default_value/&gt;&lt;dynamic_ref_qual/&gt;&lt;element&gt;current&lt;/element&gt;&lt;element_reference&gt;false&lt;/element_reference&gt;&lt;foreign_database/&gt;&lt;formula/&gt;&lt;function_definition/&gt;&lt;function_field&gt;false&lt;/function_field&gt;&lt;help/&gt;&lt;hint/&gt;&lt;internal_type display_value=""&gt;document_id&lt;/internal_type&gt;&lt;label&gt;Record&lt;/label&gt;&lt;mandatory&gt;true&lt;/mandatory&gt;&lt;max_length&gt;200&lt;/max_length&gt;&lt;model display_value="Incident Auto-Processing Workflow"&gt;cfb004b9839d3610da1b9730ceaad32f&lt;/model&gt;&lt;model_id&gt;cfb004b9839d3610da1b9730ceaad32f&lt;/model_id&gt;&lt;model_table&gt;sys_hub_flow&lt;/model_table&gt;&lt;name&gt;var__m_sys_hub_flow_input_cfb004b9839d3610da1b9730ceaad32f&lt;/name&gt;&lt;next_element/&gt;&lt;order&gt;100&lt;/order&gt;&lt;primary&gt;false&lt;/primary&gt;&lt;read_only&gt;false&lt;/read_only&gt;&lt;read_roles/&gt;&lt;reference/&gt;&lt;reference_cascade_rule/&gt;&lt;reference_floats&gt;false&lt;/reference_floats&gt;&lt;reference_key/&gt;&lt;reference_qual/&gt;&lt;reference_qual_condition/&gt;&lt;reference_type/&gt;&lt;sizeclass/&gt;&lt;spell_check&gt;false&lt;/spell_check&gt;&lt;staged&gt;false&lt;/staged&gt;&lt;sys_class_name&gt;sys_hub_flow_input&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2025-11-19 06:52:30&lt;/sys_created_on&gt;&lt;sys_id&gt;1bc0c4b9839d3610da1b9730ceaad329&lt;/sys_id&gt;&lt;sys_mod_count&gt;1&lt;/sys_mod_count&gt;&lt;sys_name/&gt;&lt;sys_package/&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Global"&gt;global&lt;/sys_scope&gt;&lt;sys_update_name/&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2025-11-19 07:05:42&lt;/sys_updated_on&gt;&lt;table_reference&gt;false&lt;/table_reference&gt;&lt;text_index&gt;false&lt;/text_index&gt;&lt;unique&gt;false&lt;/unique&gt;&lt;use_dependent_field&gt;true&lt;/use_dependent_field&gt;&lt;use_dynamic_default&gt;false&lt;/use_dynamic_default&gt;&lt;use_reference_qualifier&gt;simple&lt;/use_reference_qualifier&gt;&lt;virtual&gt;false&lt;/virtual&gt;&lt;virtual_type&gt;script&lt;/virtual_type&gt;&lt;widget/&gt;&lt;write_roles/&gt;&lt;xml_view&gt;false&lt;/xml_view&gt;&lt;/sys_hub_flow_input&gt;&lt;sys_hub_action_input_action_instance action="delete_multiple" query="action_input=1bc0c4b9839d3610da1b9730ceaad329"/&gt;&lt;sys_hub_flow_input action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;array&gt;false&lt;/array&gt;&lt;array_denormalized&gt;false&lt;/array_denormalized&gt;&lt;attributes&gt;element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name,uiTypeLabel=Table Name&lt;/attributes&gt;&lt;audit&gt;false&lt;/audit&gt;&lt;calculation&gt;&lt;![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]&gt;&lt;/calculation&gt;&lt;choice/&gt;&lt;choice_field/&gt;&lt;choice_table/&gt;&lt;column_label/&gt;&lt;comments/&gt;&lt;create_roles/&gt;&lt;default_value/&gt;&lt;defaultsort/&gt;&lt;delete_roles/&gt;&lt;dependent/&gt;&lt;dependent_on_field/&gt;&lt;display&gt;false&lt;/display&gt;&lt;dynamic_creation&gt;false&lt;/dynamic_creation&gt;&lt;dynamic_creation_script/&gt;&lt;dynamic_default_value/&gt;&lt;dynamic_ref_qual/&gt;&lt;element&gt;table_name&lt;/element&gt;&lt;element_reference&gt;false&lt;/element_reference&gt;&lt;foreign_database/&gt;&lt;formula/&gt;&lt;function_definition/&gt;&lt;function_field&gt;false&lt;/function_field&gt;&lt;help/&gt;&lt;hint/&gt;&lt;internal_type display_value=""&gt;table_name&lt;/internal_type&gt;&lt;label&gt;Table Name&lt;/label&gt;&lt;mandatory&gt;false&lt;/mandatory&gt;&lt;max_length&gt;200&lt;/max_length&gt;&lt;model display_value="Incident Auto-Processing Workflow"&gt;cfb004b9839d3610da1b9730ceaad32f&lt;/model&gt;&lt;model_id&gt;cfb004b9839d3610da1b9730ceaad32f&lt;/model_id&gt;&lt;model_table&gt;sys_hub_flow&lt;/model_table&gt;&lt;name&gt;var__m_sys_hub_flow_input_cfb004b9839d3610da1b9730ceaad32f&lt;/name&gt;&lt;next_element/&gt;&lt;order&gt;101&lt;/order&gt;&lt;primary&gt;false&lt;/primary&gt;&lt;read_only&gt;false&lt;/read_only&gt;&lt;read_roles/&gt;&lt;reference/&gt;&lt;reference_cascade_rule/&gt;&lt;reference_floats&gt;false&lt;/reference_floats&gt;&lt;reference_key/&gt;&lt;reference_qual/&gt;&lt;reference_qual_condition/&gt;&lt;reference_type/&gt;&lt;sizeclass/&gt;&lt;spell_check&gt;false&lt;/spell_check&gt;&lt;staged&gt;false&lt;/staged&gt;&lt;sys_class_name&gt;sys_hub_flow_input&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2025-11-19 06:52:30&lt;/sys_created_on&gt;&lt;sys_id&gt;57c0c4b9839d3610da1b9730ceaad3a5&lt;/sys_id&gt;&lt;sys_mod_count&gt;1&lt;/sys_mod_count&gt;&lt;sys_name/&gt;&lt;sys_package/&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Global"&gt;global&lt;/sys_scope&gt;&lt;sys_update_name/&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2025-11-19 07:05:42&lt;/sys_updated_on&gt;&lt;table_reference&gt;false&lt;/table_reference&gt;&lt;text_index&gt;false&lt;/text_index&gt;&lt;unique&gt;false&lt;/unique&gt;&lt;use_dependent_field&gt;false&lt;/use_dependent_field&gt;&lt;use_dynamic_default&gt;false&lt;/use_dynamic_default&gt;&lt;use_reference_qualifier&gt;simple&lt;/use_reference_qualifier&gt;&lt;virtual&gt;false&lt;/virtual&gt;&lt;virtual_type&gt;script&lt;/virtual_type&gt;&lt;widget/&gt;&lt;write_roles/&gt;&lt;xml_view&gt;false&lt;/xml_view&gt;&lt;/sys_hub_flow_input&gt;&lt;sys_hub_action_input_action_instance action="delete_multiple" query="action_input=57c0c4b9839d3610da1b9730ceaad3a5"/&gt;&lt;sys_hub_flow_output action="delete_multiple" query="model=cfb004b9839d3610da1b9730ceaad32f"/&gt;&lt;sys_hub_alias_mapping action="delete_multiple" query="source_id=cfb004b9839d3610da1b9730ceaad32f"/&gt;&lt;sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=cfb004b9839d3610da1b9730ceaad32f^sys_idNOT IN0fc08471839d3610da1b9730ceaad396"/&gt;&lt;sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE"&gt;&lt;comment/&gt;&lt;display_text/&gt;&lt;flow display_value="Incident Auto-Processing Workflow"&gt;cfb004b9839d3610da1b9730ceaad32f&lt;/flow&gt;&lt;generation_source/&gt;&lt;name&gt;Created&lt;/name&gt;&lt;published_version/&gt;&lt;remote_sys_id/&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2025-11-19 06:52:28&lt;/sys_created_on&gt;&lt;sys_id&gt;0fc08471839d3610da1b9730ceaad396&lt;/sys_id&gt;&lt;sys_mod_count&gt;2&lt;/sys_mod_count&gt;&lt;sys_scope/&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2025-11-19 07:05:42&lt;/sys_updated_on&gt;&lt;trigger_definition display_value="Created"&gt;798916a0c31322002841b63b12d3ae7c&lt;/trigger_definition&gt;&lt;trigger_inputs&gt;H4sIAAAAAAAA/9VY227jNhD9FUFPXcAFdLHjOG+7ThYNkCao420fglSgRNImSlOuRCnrXeTfO9TNsi6OL3LqvAQQSXPOHJ45Q+bpp86RS7h+pU+Ry4ne05mQJBCIT1dLAsNSDTsCLdTcAgmMpB+s9CsZRKSn08BfTMliyZGExRTxEAb9AJNAvzJ7eox4RB5X4S2GneD3yTbZnno2Dd9MeAwTIWEIsxA2W/2ZzdyuZ7w54zggQr96eu7pSxTAXlLF+VmZkgDc2chKu0/hMwXDox4aWcTwbNO2LMOwLvume2G7poVtRAwD1lUpqcCWDcyscybfJRGY4IKOGmkBQfhB8FWxYg6cpwQt0PeQ/YDdLw21jhLIyiPpXPHpZCSlw97cZx55WErmi3QkxZlO+jxaiPsUv6KXUBRxmdMLI1EI+5GlgqxAZIjo49x/meQBvzKRZJdNct9DvPhCUgbMjSQJ1VFQxuFQnJSb0I+CBP3kZvwwuXb++jwd/3YzcSY3j9PJ7Xh6c62/Jnk5/0ZqxxRhhsVJ03ktNPGVEa4OUEQLF9D09NAL2FJ+9iSLc/G99taCHvsCs4SVmqi9fCrcFHWe/TZVG0arrr1SxFzbf9/8UZd1OniYosdl7ImiLy4QwgS1KNqlJUWXOWkALRvoKee9TdvZyC7i7hvG/yTvzLUOVffCx4Rfr7fTYXI2A70zsYykYusFCRk60ncQxk6JR7UUML0l9zS31ze1HUQCfuAU51FXeEJbwd8dCwHuE9Rnzk2yJczTu2zLSSQ0Hw4O/mheFAA1Ussdj94u0CxjlD4STjxZEgH9Fpa/fmdhyMSshLoImnBQi1mEAzFpeUpp7PDI4M9dlned9LhCZqXMD6/x/PSS+jZNSl1CLWOoqts0bJeaxtAYIIptw/CsUn3XIbZilxWhnKTO96vyMJEo30GQVeIz8Ea5RnYSV7ypzJwEJZzMTMbdQDM7gmYpaBVTtPdyxUKs6fD1pma3pdbxXQHhGMEv8K7muKMvUu6/gCEf4Iku8v6ZBX4kcNWk1J4aE9p6hfZLxt+nDv2R+gHZDmBzxTk545r2XLhIrE7miTY13RHpEwOs0AYXdAejkeshi9LhxZBYZsUT1+AaEX8IL3xDg3GTiNt8sVFOcZMK93DEIwDW3HFvgMf7YibXRldM5z6G/73MiXAAauBw5XA1G5xxeFLnc916QC10vK76rnzgLktKRaeXI29gDofeEF494AK0T1xk9q0BGg0v7MtBxQVq8LZBlw1svctbKFyFCZAWh/iWTp3Xs/+UUg6JlKpx7d/PBdx4k9+gNEipp6pj0RKj8QPt3he/3q7XaY8EWmXyIO6qse+CQh2sdloYri/ntZsFhP4C4xuh1Y20hZWze5JVRBJv5nqiJxnpXw5G1G42HjpqMp41xHbwZ38R2bFu4tYKbLqR7FoGcWM1tV4hDhB2RTzlu8WWy09XpJidk2KdjhT76AtXXqGt79BDwH6gxpbcNo7pbiomcXxatvRrX4MJDYJojGrZ/ycJ1tyVJucEKOVws4aAmop+rJeXe0sdSqHg9wWS3tVrPQ6GtexadX7tqyKF93hBEzxEg4HdcnceVV/QTTDfyOLsm9netRI3ld7WjrbfvtU9G3taScibOtmxW3WadXPLOi7rxqb1VtbHt6Nt7/8GFGfaaJ7/AzYmt/7THwAA&lt;/trigger_inputs&gt;&lt;trigger_outputs/&gt;&lt;trigger_type&gt;record_create&lt;/trigger_type&gt;&lt;updation_source/&gt;&lt;/sys_hub_trigger_instance_v2&gt;&lt;sys_hub_action_instance_v2 action="delete_multiple" query="flow=cfb004b9839d3610da1b9730ceaad32f^sys_idNOT INb62304fd839d3610da1b9730ceaad3f0,cc314c35839d3610da1b9730ceaad3e0"/&gt;&lt;sys_hub_action_instance_v2 action="INSERT_OR_UPDATE"&gt;&lt;action_type display_value="Send Email"&gt;c1806bf4a70323008299b39f087901cb&lt;/action_type&gt;&lt;action_type_parent display_value="Send Email"&gt;98c181d20b100300d97d8bf637673ab5&lt;/action_type_parent&gt;&lt;attributes/&gt;&lt;comment/&gt;&lt;compiled_snapshot&gt;c1806bf4a70323008299b39f087901cb&lt;/compiled_snapshot&gt;&lt;display_text/&gt;&lt;flow display_value="Incident Auto-Processing Workflow"&gt;cfb004b9839d3610da1b9730ceaad32f&lt;/flow&gt;&lt;generation_source/&gt;&lt;order&gt;2&lt;/order&gt;&lt;parent_ui_id/&gt;&lt;sys_class_name&gt;sys_hub_action_instance_v2&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2025-11-19 07:02:50&lt;/sys_created_on&gt;&lt;sys_id&gt;b62304fd839d3610da1b9730ceaad3f0&lt;/sys_id&gt;&lt;sys_mod_count&gt;4&lt;/sys_mod_count&gt;&lt;sys_scope display_value="Global"&gt;global&lt;/sys_scope&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2025-11-19 07:28:31&lt;/sys_updated_on&gt;&lt;ui_id&gt;0a4877d2-e8e1-4c38-a66a-e26227aa33b6&lt;/ui_id&gt;&lt;updation_source/&gt;&lt;values&gt;H4sIAAAAAAAA/+1YbW/iOBD+K758pjSFAqXfelS9rdTtnha0q9N2hRzHIb46cc5xynKI/37jOK9AaWhZbavrt2Q8Hj8zfh6Pk29Li7nWuXXqntl9xzvFA7vb6dr2WWc4dLpDzz4bDO0T4lotK8QBBU9JiZD6/QHzRBuWy5GkWFF3etImiZQ0VKsVjLssjjhefMncwEJ8xl0Yt86/fW9ZEZYQUVFpnS/XhppC4tihHFwnWM6oQp9zaOtQ1SLS764gSQDwpiw33mQBLrMRdH0JIzBJo7JbFv2haOhSgONhHtOWFeDQxUrIRWGB3N1PIS8NPgsVhLyIY0EY1CVGyqeIBphxNGfKRxgZYG1Lx/sRs38BXLejQ3kUakA0VhYS5gIiq2KeZiWF4ety2LvECo+VTIhKZFFpwQiNTTVd6uGEq1HVZhw+RYqJ0ExR2OH5bMGTILw1RbSKAJWdTGIAQyNdG50sLA6Je2NfzD/nYK9YmFYxqwoXBPPizRtTLIl/xSjXWx0mgQO+LQsrJZmTKA0TSMHBq1xnmkLVa4En5TTdygBHEQtn00iKB5YuCPCD9ozDS9vjYg7zYzYL25joXNuwe7h9BfbL1PwFS6YT/whhYPKqZcWLeMRxHJfpQ/2n/yQavSlGHY6ePU0JpycTySJ1AUs90CzZVSuT2MlwF5/d05K3lZilzCqEWFNWhQv7KawBolJhmh3bEWbq2rDdVOeiWzOQaetkT20ZhmXSmoCelJG8URJSGbxCTmd2XU6PyOh1yKcQRWP91HXyc7QAJImnhtBZbuniz9DIU8qw+33H6Tu9Qbfk4ZB47sDx+nhAuiXv5nCeygDL+2l6nlbkcbKpi+yk2E8TDbDkmgDd8cSl6GsOahfOTCSOEHCohesKAaTHV2l1C4V0XtR9DDWREgg2ky+g5xSQtLHsSMrHCrEYxbBbbTQRiGVZVWa00EIkKEhiBW4KRmriq7Wx09eru4wOmfVyK1fehDAPL8De7kaAS2Jjf6rE7stfG+rBqYRLVjul2GqFNrXZeN5+6m2QSNHRxGZWmUhj2MNwtqbRcW7M9NndrU/TsDbkWWlQ9uuVyltRggbOWcBSQhgNH0wcuVGjN/yAh20iWhUycneyj9o1whFSkdEBPpcaLJ5TfzTaRLIP9U+f15reuf9WuF9+s+z8Bqf9Go+cQ1O6weo5pX9f47SzN6l776T+n5C6t5tWpEakOHH+pkRViJ1/bqPlsni8TX9gwI3lgtyHYs6pO6Pu41/qTabuefF5OqdcKuMio21Z7iOZ/vsV6Jcr5vDywDup5HXq56xwFxVt3CW23SUR0piPFAsXAaFSCOVAYe7TQffOujNu9APlXIAURum9P/1BBHcpE+I4Mj534V4h/xKJRPmfMuTjGDmUhoiLGYgKATUR1AmKCC9KL32RvqV/fv+QIolWq/aL1l9T9fk2oZuAjjQzYFPTvYCd1t5ALqlQxbju/6dkQjK10M75c+7zTNBfKZozzlESgTtNv/VjDYMvXlaMiY/Dex2uVU/heoLGVD6ANHWi9/U1Ng/NbM0aZ4ztt6MjdHRkBpqx6Fks2bJYc948xostQR9lCjrexpUtEXawJ49R4c+WAE8y6rmMeYwROaynOLFfN2xwhBUXR3OAbZxoWR/0VcDXuuCHycebsgcOXnht7Pd63f57F3zxvTGaux1XiijKcjvw3fH7fzvs/UMpHQAA&lt;/values&gt;&lt;/sys_hub_action_instance_v2&gt;&lt;sys_hub_alias_mapping action="delete_multiple" query="source_id=b62304fd839d3610da1b9730ceaad3f0"/&gt;&lt;sys_hub_action_instance_v2 action="INSERT_OR_UPDATE"&gt;&lt;action_type display_value="Update Record"&gt;f9d01dd2c31332002841b63b12d3aea1&lt;/action_type&gt;&lt;action_type_parent display_value="Update Record"&gt;baf174c8c3c232002841b63b12d3aee4&lt;/action_type_parent&gt;&lt;attributes/&gt;&lt;comment/&gt;&lt;compiled_snapshot&gt;f9d01dd2c31332002841b63b12d3aea1&lt;/compiled_snapshot&gt;&lt;display_text/&gt;&lt;flow display_value="Incident Auto-Processing Workflow"&gt;cfb004b9839d3610da1b9730ceaad32f&lt;/flow&gt;&lt;generation_source/&gt;&lt;order&gt;1&lt;/order&gt;&lt;parent_ui_id/&gt;&lt;sys_class_name&gt;sys_hub_action_instance_v2&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2025-11-19 06:54:12&lt;/sys_created_on&gt;&lt;sys_id&gt;cc314c35839d3610da1b9730ceaad3e0&lt;/sys_id&gt;&lt;sys_mod_count&gt;5&lt;/sys_mod_count&gt;&lt;sys_scope display_value="Global"&gt;global&lt;/sys_scope&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2025-11-19 07:30:06&lt;/sys_updated_on&gt;&lt;ui_id&gt;37f96d94-cfae-4e9e-ab22-7afdba36159b&lt;/ui_id&gt;&lt;updation_source/&gt;&lt;values&gt;H4sIAAAAAAAA/+1VXWvbMBT9K0HPnrHjNLR5GwmBQtdCW/LSFSNL14lAlj1JTpsF//ddy3IS0i6k0IcVlifrfumcq3PI05YITiYkGvIovorHLImTZBhFw8tRnI2TLB7yhAIACYiiBWDlmsoaDJ7dBwYYtbAs9eZnHUUJz/k3w7SoLHCs4cJUkm4WZ5SylZBcgyKTp+eAVFTjdRY0mWyPUufilTQDiaVzAZKbdwjYTdWeLRSI0ULaEeriN7750ScHC58sNW9BxVEUEHi1oDiin+RUGghIQRWnFgmSidU1BjRQfqfkZlexEsriWNLWvhrxGwHE48j92uockCaDrmJ3TP0au3A+o5Y+4Hxma+1L2aoUDEm5BXHIaS3t9DDWFdxVVpSqa7E0k313KetC3XbrIbsB/athpDYIAqqWbYu/I5c/rMqX+x7kXCi3GU9UlozK3Ylaq0VW2xbOloCEAuekBa0qoZZppcu1cM0IpQiXEg9hLssXvNOIpQopa3GHuFsazjE+c+EF1aIl8QPHYHMTELMxU0mN2VPBHaa/6hZJR8xTSN0W3ApSJ4u22WnxO161hp5iF3Ma9NJtv09VkhovyIVCVTRNE3h7jeCkXOO9OjUwlNiBvbbbKaoIPZLGIas17to2zVtrfdhBZ0DqHXTfYzrG6B3ES1a7BxX8yD4znxlczw6981nWGf03zT9lGgd8J/rs4pTC2NVeUAcz98IXigm3uTdav95nPqb5MxD1mn90L/0+wv6P4zh2c9g7uO0SXvQXnyb6y68kek/jy6v+b1p//gO6a7qdQQkAAA==&lt;/values&gt;&lt;/sys_hub_action_instance_v2&gt;&lt;sys_hub_alias_mapping action="delete_multiple" query="source_id=cc314c35839d3610da1b9730ceaad3e0"/&gt;&lt;sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=cfb004b9839d3610da1b9730ceaad32f"/&gt;&lt;sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=cfb004b9839d3610da1b9730ceaad32f"/&gt;&lt;sys_hub_pill_compound action="delete_multiple" query="attached_to=cfb004b9839d3610da1b9730ceaad32f"/&gt;&lt;sys_hub_flow_variable action="delete_multiple" query="model=cfb004b9839d3610da1b9730ceaad32f"/&gt;&lt;sys_documentation action="INSERT_OR_UPDATE"&gt;&lt;element&gt;current&lt;/element&gt;&lt;help/&gt;&lt;hint/&gt;&lt;label&gt;Record&lt;/label&gt;&lt;language&gt;en&lt;/language&gt;&lt;name&gt;var__m_sys_hub_flow_input_cfb004b9839d3610da1b9730ceaad32f&lt;/name&gt;&lt;plural/&gt;&lt;sys_class_name&gt;sys_documentation&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2025-11-19 06:52:30&lt;/sys_created_on&gt;&lt;sys_id&gt;53c0c4b9839d3610da1b9730ceaad388&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_name/&gt;&lt;sys_package display_value="Global" source="global"&gt;global&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Global"&gt;global&lt;/sys_scope&gt;&lt;sys_update_name/&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2025-11-19 06:52:30&lt;/sys_updated_on&gt;&lt;url/&gt;&lt;url_target/&gt;&lt;/sys_documentation&gt;&lt;sys_documentation action="INSERT_OR_UPDATE"&gt;&lt;element&gt;table_name&lt;/element&gt;&lt;help/&gt;&lt;hint/&gt;&lt;label&gt;Table Name&lt;/label&gt;&lt;language&gt;en&lt;/language&gt;&lt;name&gt;var__m_sys_hub_flow_input_cfb004b9839d3610da1b9730ceaad32f&lt;/name&gt;&lt;plural/&gt;&lt;sys_class_name&gt;sys_documentation&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2025-11-19 06:52:30&lt;/sys_created_on&gt;&lt;sys_id&gt;63c0c4b9839d3610da1b9730ceaad3ac&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_name/&gt;&lt;sys_package display_value="Global" source="global"&gt;global&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Global"&gt;global&lt;/sys_scope&gt;&lt;sys_update_name/&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2025-11-19 06:52:30&lt;/sys_updated_on&gt;&lt;url/&gt;&lt;url_target/&gt;&lt;/sys_documentation&gt;&lt;sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_cfb004b9839d3610da1b9730ceaad32f"/&gt;&lt;sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_cfb004b9839d3610da1b9730ceaad32f"/&gt;&lt;sys_hub_flow_snapshot action="INSERT_OR_UPDATE"&gt;&lt;access&gt;public&lt;/access&gt;&lt;acls/&gt;&lt;active&gt;true&lt;/active&gt;&lt;annotation/&gt;&lt;attributes&gt;browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,viewActivatedIn=naturalLanguage&lt;/attributes&gt;&lt;authored_on_release_version&gt;28100&lt;/authored_on_release_version&gt;&lt;callable_by_client_api&gt;false&lt;/callable_by_client_api&gt;&lt;category/&gt;&lt;copied_from/&gt;&lt;copied_from_name/&gt;&lt;description&gt;Automatically categorize, assign, and notify on incident creation&lt;/description&gt;&lt;flow_priority&gt;MEDIUM&lt;/flow_priority&gt;&lt;internal_name&gt;incident_autoprocessing_workflow&lt;/internal_name&gt;&lt;label_cache&gt;[{"name":"Created_1.current","label":"Trigger - Record Created➛Incident Record","reference":"incident","reference_display":"Incident","type":"reference","base_type":"reference","usedInstances":{"37f96d94-cfae-4e9e-ab22-7afdba36159b":["record"],"0a4877d2-e8e1-4c38-a66a-e26227aa33b6":["record"]},"attributes":{}},{"name":"Created_1.current.caller_id.email","label":"Trigger - Record Created➛Incident Record➛Caller➛Email","reference":"","reference_display":"Email","type":"email","base_type":"email","parent_table_name":"sys_user","column_name":"email","usedInstances":{"0a4877d2-e8e1-4c38-a66a-e26227aa33b6":["ah_to"]}}]&lt;/label_cache&gt;&lt;master&gt;true&lt;/master&gt;&lt;name&gt;Incident Auto-Processing Workflow&lt;/name&gt;&lt;natlang/&gt;&lt;outputs/&gt;&lt;parent_flow display_value="Incident Auto-Processing Workflow"&gt;cfb004b9839d3610da1b9730ceaad32f&lt;/parent_flow&gt;&lt;remote_trigger_id/&gt;&lt;run_as&gt;user&lt;/run_as&gt;&lt;run_with_roles/&gt;&lt;sc_callable&gt;false&lt;/sc_callable&gt;&lt;status&gt;published&lt;/status&gt;&lt;sys_class_name&gt;sys_hub_flow_snapshot&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2025-11-19 07:05:43&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;c1d3483183dd3610da1b9730ceaad374&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_name/&gt;&lt;sys_overrides/&gt;&lt;sys_package/&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Global"&gt;global&lt;/sys_scope&gt;&lt;sys_update_name/&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2025-11-19 07:05:43&lt;/sys_updated_on&gt;&lt;type&gt;flow&lt;/type&gt;&lt;version&gt;2&lt;/version&gt;&lt;/sys_hub_flow_snapshot&gt;&lt;sys_translated_text action="delete_multiple" query="documentkey=c1d3483183dd3610da1b9730ceaad374"/&gt;&lt;sys_variable_value action="delete_multiple" query="document_key=c1d3483183dd3610da1b9730ceaad374"/&gt;&lt;sys_hub_flow_stage action="delete_multiple" query="flow=c1d3483183dd3610da1b9730ceaad374"/&gt;&lt;sys_flow_cat_variable_model action="delete_multiple" query="id=c1d3483183dd3610da1b9730ceaad374^sys_idNOT IN01d3483183dd3610da1b9730ceaad376"/&gt;&lt;sys_flow_cat_variable_model action="INSERT_OR_UPDATE"&gt;&lt;id&gt;c1d3483183dd3610da1b9730ceaad374&lt;/id&gt;&lt;name&gt;Incident Auto-Processing Workflow&lt;/name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2025-11-19 07:05:43&lt;/sys_created_on&gt;&lt;sys_id&gt;01d3483183dd3610da1b9730ceaad376&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_scope/&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2025-11-19 07:05:43&lt;/sys_updated_on&gt;&lt;/sys_flow_cat_variable_model&gt;&lt;sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=01d3483183dd3610da1b9730ceaad376"/&gt;&lt;sys_hub_flow_input action="delete_multiple" query="model=c1d3483183dd3610da1b9730ceaad374^sys_idNOT IN09d3483183dd3610da1b9730ceaad377,0dd3483183dd3610da1b9730ceaad388"/&gt;&lt;sys_hub_flow_input action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;array&gt;false&lt;/array&gt;&lt;array_denormalized&gt;false&lt;/array_denormalized&gt;&lt;attributes&gt;element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id,uiTypeLabel=Document ID&lt;/attributes&gt;&lt;audit&gt;false&lt;/audit&gt;&lt;calculation&gt;&lt;![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]&gt;&lt;/calculation&gt;&lt;choice/&gt;&lt;choice_field/&gt;&lt;choice_table/&gt;&lt;column_label/&gt;&lt;comments/&gt;&lt;create_roles/&gt;&lt;default_value/&gt;&lt;defaultsort/&gt;&lt;delete_roles/&gt;&lt;dependent&gt;table_name&lt;/dependent&gt;&lt;dependent_on_field&gt;table_name&lt;/dependent_on_field&gt;&lt;display&gt;false&lt;/display&gt;&lt;dynamic_creation&gt;false&lt;/dynamic_creation&gt;&lt;dynamic_creation_script/&gt;&lt;dynamic_default_value/&gt;&lt;dynamic_ref_qual/&gt;&lt;element&gt;current&lt;/element&gt;&lt;element_reference&gt;false&lt;/element_reference&gt;&lt;foreign_database/&gt;&lt;formula/&gt;&lt;function_definition/&gt;&lt;function_field&gt;false&lt;/function_field&gt;&lt;help/&gt;&lt;hint/&gt;&lt;internal_type display_value=""&gt;document_id&lt;/internal_type&gt;&lt;label&gt;Record&lt;/label&gt;&lt;mandatory&gt;true&lt;/mandatory&gt;&lt;max_length&gt;200&lt;/max_length&gt;&lt;model display_value="Incident Auto-Processing Workflow"&gt;c1d3483183dd3610da1b9730ceaad374&lt;/model&gt;&lt;model_id&gt;c1d3483183dd3610da1b9730ceaad374&lt;/model_id&gt;&lt;model_table&gt;sys_hub_flow_snapshot&lt;/model_table&gt;&lt;name&gt;var__m_sys_hub_flow_input_c1d3483183dd3610da1b9730ceaad374&lt;/name&gt;&lt;next_element/&gt;&lt;order&gt;100&lt;/order&gt;&lt;primary&gt;false&lt;/primary&gt;&lt;read_only&gt;false&lt;/read_only&gt;&lt;read_roles/&gt;&lt;reference/&gt;&lt;reference_cascade_rule/&gt;&lt;reference_floats&gt;false&lt;/reference_floats&gt;&lt;reference_key/&gt;&lt;reference_qual/&gt;&lt;reference_qual_condition/&gt;&lt;reference_type/&gt;&lt;sizeclass/&gt;&lt;spell_check&gt;false&lt;/spell_check&gt;&lt;staged&gt;false&lt;/staged&gt;&lt;sys_class_name&gt;sys_hub_flow_input&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2025-11-19 07:05:43&lt;/sys_created_on&gt;&lt;sys_id&gt;09d3483183dd3610da1b9730ceaad377&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_name/&gt;&lt;sys_package/&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Global"&gt;global&lt;/sys_scope&gt;&lt;sys_update_name/&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2025-11-19 07:05:43&lt;/sys_updated_on&gt;&lt;table_reference&gt;false&lt;/table_reference&gt;&lt;text_index&gt;false&lt;/text_index&gt;&lt;unique&gt;false&lt;/unique&gt;&lt;use_dependent_field&gt;true&lt;/use_dependent_field&gt;&lt;use_dynamic_default&gt;false&lt;/use_dynamic_default&gt;&lt;use_reference_qualifier&gt;simple&lt;/use_reference_qualifier&gt;&lt;virtual&gt;false&lt;/virtual&gt;&lt;virtual_type&gt;script&lt;/virtual_type&gt;&lt;widget/&gt;&lt;write_roles/&gt;&lt;xml_view&gt;false&lt;/xml_view&gt;&lt;/sys_hub_flow_input&gt;&lt;sys_hub_action_input_action_instance action="delete_multiple" query="action_input=09d3483183dd3610da1b9730ceaad377"/&gt;&lt;sys_hub_flow_input action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;array&gt;false&lt;/array&gt;&lt;array_denormalized&gt;false&lt;/array_denormalized&gt;&lt;attributes&gt;element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name,uiTypeLabel=Table Name&lt;/attributes&gt;&lt;audit&gt;false&lt;/audit&gt;&lt;calculation&gt;&lt;![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]&gt;&lt;/calculation&gt;&lt;choice/&gt;&lt;choice_field/&gt;&lt;choice_table/&gt;&lt;column_label/&gt;&lt;comments/&gt;&lt;create_roles/&gt;&lt;default_value/&gt;&lt;defaultsort/&gt;&lt;delete_roles/&gt;&lt;dependent/&gt;&lt;dependent_on_field/&gt;&lt;display&gt;false&lt;/display&gt;&lt;dynamic_creation&gt;false&lt;/dynamic_creation&gt;&lt;dynamic_creation_script/&gt;&lt;dynamic_default_value/&gt;&lt;dynamic_ref_qual/&gt;&lt;element&gt;table_name&lt;/element&gt;&lt;element_reference&gt;false&lt;/element_reference&gt;&lt;foreign_database/&gt;&lt;formula/&gt;&lt;function_definition/&gt;&lt;function_field&gt;false&lt;/function_field&gt;&lt;help/&gt;&lt;hint/&gt;&lt;internal_type display_value=""&gt;table_name&lt;/internal_type&gt;&lt;label&gt;Table Name&lt;/label&gt;&lt;mandatory&gt;false&lt;/mandatory&gt;&lt;max_length&gt;200&lt;/max_length&gt;&lt;model display_value="Incident Auto-Processing Workflow"&gt;c1d3483183dd3610da1b9730ceaad374&lt;/model&gt;&lt;model_id&gt;c1d3483183dd3610da1b9730ceaad374&lt;/model_id&gt;&lt;model_table&gt;sys_hub_flow_snapshot&lt;/model_table&gt;&lt;name&gt;var__m_sys_hub_flow_input_c1d3483183dd3610da1b9730ceaad374&lt;/name&gt;&lt;next_element/&gt;&lt;order&gt;101&lt;/order&gt;&lt;primary&gt;false&lt;/primary&gt;&lt;read_only&gt;false&lt;/read_only&gt;&lt;read_roles/&gt;&lt;reference/&gt;&lt;reference_cascade_rule/&gt;&lt;reference_floats&gt;false&lt;/reference_floats&gt;&lt;reference_key/&gt;&lt;reference_qual/&gt;&lt;reference_qual_condition/&gt;&lt;reference_type/&gt;&lt;sizeclass/&gt;&lt;spell_check&gt;false&lt;/spell_check&gt;&lt;staged&gt;false&lt;/staged&gt;&lt;sys_class_name&gt;sys_hub_flow_input&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2025-11-19 07:05:43&lt;/sys_created_on&gt;&lt;sys_id&gt;0dd3483183dd3610da1b9730ceaad388&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_name/&gt;&lt;sys_package/&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Global"&gt;global&lt;/sys_scope&gt;&lt;sys_update_name/&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2025-11-19 07:05:43&lt;/sys_updated_on&gt;&lt;table_reference&gt;false&lt;/table_reference&gt;&lt;text_index&gt;false&lt;/text_index&gt;&lt;unique&gt;false&lt;/unique&gt;&lt;use_dependent_field&gt;false&lt;/use_dependent_field&gt;&lt;use_dynamic_default&gt;false&lt;/use_dynamic_default&gt;&lt;use_reference_qualifier&gt;simple&lt;/use_reference_qualifier&gt;&lt;virtual&gt;false&lt;/virtual&gt;&lt;virtual_type&gt;script&lt;/virtual_type&gt;&lt;widget/&gt;&lt;write_roles/&gt;&lt;xml_view&gt;false&lt;/xml_view&gt;&lt;/sys_hub_flow_input&gt;&lt;sys_hub_action_input_action_instance action="delete_multiple" query="action_input=0dd3483183dd3610da1b9730ceaad388"/&gt;&lt;sys_hub_flow_output action="delete_multiple" query="model=c1d3483183dd3610da1b9730ceaad374"/&gt;&lt;sys_hub_alias_mapping action="delete_multiple" query="source_id=c1d3483183dd3610da1b9730ceaad374"/&gt;&lt;sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=c1d3483183dd3610da1b9730ceaad374^sys_idNOT INc1d3483183dd3610da1b9730ceaad3a0"/&gt;&lt;sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE"&gt;&lt;comment/&gt;&lt;display_text/&gt;&lt;flow display_value="Incident Auto-Processing Workflow"&gt;c1d3483183dd3610da1b9730ceaad374&lt;/flow&gt;&lt;generation_source/&gt;&lt;name&gt;Created&lt;/name&gt;&lt;published_version/&gt;&lt;remote_sys_id/&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2025-11-19 07:05:43&lt;/sys_created_on&gt;&lt;sys_id&gt;c1d3483183dd3610da1b9730ceaad3a0&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_scope/&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2025-11-19 07:05:43&lt;/sys_updated_on&gt;&lt;trigger_definition display_value="Created"&gt;798916a0c31322002841b63b12d3ae7c&lt;/trigger_definition&gt;&lt;trigger_inputs&gt;H4sIAAAAAAAA/9VY227jNhD9FUFPXcAFdLHjOG+7ThYNkCao420fglSgRNImSlOuRCnrXeTfO9TNsi6OL3LqvAQQSXPOHJ45Q+bpp86RS7h+pU+Ry4ne05mQJBCIT1dLAsNSDTsCLdTcAgmMpB+s9CsZRKSn08BfTMliyZGExRTxEAb9AJNAvzJ7eox4RB5X4S2GneD3yTbZnno2Dd9MeAwTIWEIsxA2W/2ZzdyuZ7w54zggQr96eu7pSxTAXlLF+VmZkgDc2chKu0/hMwXDox4aWcTwbNO2LMOwLvume2G7poVtRAwD1lUpqcCWDcyscybfJRGY4IKOGmkBQfhB8FWxYg6cpwQt0PeQ/YDdLw21jhLIyiPpXPHpZCSlw97cZx55WErmi3QkxZlO+jxaiPsUv6KXUBRxmdMLI1EI+5GlgqxAZIjo49x/meQBvzKRZJdNct9DvPhCUgbMjSQJ1VFQxuFQnJSb0I+CBP3kZvwwuXb++jwd/3YzcSY3j9PJ7Xh6c62/Jnk5/0ZqxxRhhsVJ03ktNPGVEa4OUEQLF9D09NAL2FJ+9iSLc/G99taCHvsCs4SVmqi9fCrcFHWe/TZVG0arrr1SxFzbf9/8UZd1OniYosdl7ImiLy4QwgS1KNqlJUWXOWkALRvoKee9TdvZyC7i7hvG/yTvzLUOVffCx4Rfr7fTYXI2A70zsYykYusFCRk60ncQxk6JR7UUML0l9zS31ze1HUQCfuAU51FXeEJbwd8dCwHuE9Rnzk2yJczTu2zLSSQ0Hw4O/mheFAA1Ussdj94u0CxjlD4STjxZEgH9Fpa/fmdhyMSshLoImnBQi1mEAzFpeUpp7PDI4M9dlned9LhCZqXMD6/x/PSS+jZNSl1CLWOoqts0bJeaxtAYIIptw/CsUn3XIbZilxWhnKTO96vyMJEo30GQVeIz8Ea5RnYSV7ypzJwEJZzMTMbdQDM7gmYpaBVTtPdyxUKs6fD1pma3pdbxXQHhGMEv8K7muKMvUu6/gCEf4Iku8v6ZBX4kcNWk1J4aE9p6hfZLxt+nDv2R+gHZDmBzxTk545r2XLhIrE7miTY13RHpEwOs0AYXdAejkeshi9LhxZBYZsUT1+AaEX8IL3xDg3GTiNt8sVFOcZMK93DEIwDW3HFvgMf7YibXRldM5z6G/73MiXAAauBw5XA1G5xxeFLnc916QC10vK76rnzgLktKRaeXI29gDofeEF494AK0T1xk9q0BGg0v7MtBxQVq8LZBlw1svctbKFyFCZAWh/iWTp3Xs/+UUg6JlKpx7d/PBdx4k9+gNEipp6pj0RKj8QPt3he/3q7XaY8EWmXyIO6qse+CQh2sdloYri/ntZsFhP4C4xuh1Y20hZWze5JVRBJv5nqiJxnpXw5G1G42HjpqMp41xHbwZ38R2bFu4tYKbLqR7FoGcWM1tV4hDhB2RTzlu8WWy09XpJidk2KdjhT76AtXXqGt79BDwH6gxpbcNo7pbiomcXxatvRrX4MJDYJojGrZ/ycJ1tyVJucEKOVws4aAmop+rJeXe0sdSqHg9wWS3tVrPQ6GtexadX7tqyKF93hBEzxEg4HdcnceVV/QTTDfyOLsm9netRI3ld7WjrbfvtU9G3taScibOtmxW3WadXPLOi7rxqb1VtbHt6Nt7/8GFGfaaJ7/AzYmt/7THwAA&lt;/trigger_inputs&gt;&lt;trigger_outputs/&gt;&lt;trigger_type&gt;record_create&lt;/trigger_type&gt;&lt;updation_source/&gt;&lt;/sys_hub_trigger_instance_v2&gt;&lt;sys_hub_action_instance_v2 action="delete_multiple" query="flow=c1d3483183dd3610da1b9730ceaad374^sys_idNOT IN0dd3483183dd3610da1b9730ceaad39a,c5d3483183dd3610da1b9730ceaad39d"/&gt;&lt;sys_hub_action_instance_v2 action="INSERT_OR_UPDATE"&gt;&lt;action_type display_value="Update Record"&gt;f9d01dd2c31332002841b63b12d3aea1&lt;/action_type&gt;&lt;action_type_parent display_value="Update Record"&gt;baf174c8c3c232002841b63b12d3aee4&lt;/action_type_parent&gt;&lt;attributes/&gt;&lt;comment/&gt;&lt;compiled_snapshot&gt;f9d01dd2c31332002841b63b12d3aea1&lt;/compiled_snapshot&gt;&lt;display_text/&gt;&lt;flow display_value="Incident Auto-Processing Workflow"&gt;c1d3483183dd3610da1b9730ceaad374&lt;/flow&gt;&lt;generation_source/&gt;&lt;order&gt;1&lt;/order&gt;&lt;parent_ui_id/&gt;&lt;sys_class_name&gt;sys_hub_action_instance_v2&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2025-11-19 07:05:43&lt;/sys_created_on&gt;&lt;sys_id&gt;0dd3483183dd3610da1b9730ceaad39a&lt;/sys_id&gt;&lt;sys_mod_count&gt;1&lt;/sys_mod_count&gt;&lt;sys_scope display_value="Global"&gt;global&lt;/sys_scope&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2025-11-19 07:05:43&lt;/sys_updated_on&gt;&lt;ui_id&gt;37f96d94-cfae-4e9e-ab22-7afdba36159b&lt;/ui_id&gt;&lt;updation_source/&gt;&lt;values&gt;H4sIAAAAAAAA/+VWTW/iMBD9K1FOILFRAv1kTyuqSpW6rdSuemmryMQTsNaxU8eBsjT/fcexE2hLWZB6qTYHhOfzvfGbwP3SZ9Qf+gdAw+g0OkoG0WDQD8P+yUE0PhqMoz4dEIDI7/mCZICRChKpKJ5nhJfGsFyOFBANNI6CpFQKhK4q9FNW5Jws7lwYWpIp4xT9/vD+sefnRGFFDcofLt+4doXEyRg4ht40mN5i1IvcnKlMygxxxawxXrrMM+fxLs7Qg0kGThT2fHjWICggkJTwAnp+RgQlWqqFP9SqRAOSpteCL9qIKRPaEs3Ic8H+YOeD0MSlgMwSN4T2GLsBWXN6RjS5xcqJLlU7L8kSKOxMKKSk5Hq0brMB17lmUtgUTca8yZa8zMSVnYjfFli7j7JAEJAbnga5pZXeTuX8pgF5zkQ9EkeRy4Tw9kS0VmxcagNn6QOHesYZyXMmJnGu5IzVyQglCyYcD0HK5Rx7FmwiApIY3AFOlQTnaD+rzXdEMUPiJ5bB5KrnF4tixElRrKjgDOOn0iCxxByFuJ5CPYK4VoJJThTL9Q9sNQMHvOo50Y8PtyksOV0Jaq3mSvhMJKye3DutX6w8+2l+B0SN5n/VN70ZoZP9O9vleq53ZR1O9IefJvqTryR6R+PLq/5fWg/7W9+ma0qq5V2s6TzBl/sENfBQhuGApvSb7QP0vfC3he63CTvgbTbhnAGnxQYCzRpAhhg1xJbQm1VwTu/OOdvfgE/bh+gorJ8vtBX/wU+BpWhttQaddM33bZF+Jy1FDbfT9ZYPwsNnRpSHTBLP6t5LaVxTwZlMJqCav0VBMZVKG851LcNYy0s5BzUiBXS63201+8lSr2MiAzP25+u0Y2r3j3NkP0eN2lPXdgTXN/ReXrwNSVxOmNic0XIwjwJUnPBsJBNPJbOr3D920CoP8Lo/wsZJrmW+FzI0/f4w52NsU6LonCjYA1whU71K2REeCo8zVAZe1b4QX/d7DXGvkT+IqltrA/VdkBnQdm2rqnr8C+tg+vbBCwAA&lt;/values&gt;&lt;/sys_hub_action_instance_v2&gt;&lt;sys_hub_alias_mapping action="delete_multiple" query="source_id=0dd3483183dd3610da1b9730ceaad39a"/&gt;&lt;sys_hub_action_instance_v2 action="INSERT_OR_UPDATE"&gt;&lt;action_type display_value="Send Email"&gt;c1806bf4a70323008299b39f087901cb&lt;/action_type&gt;&lt;action_type_parent display_value="Send Email"&gt;98c181d20b100300d97d8bf637673ab5&lt;/action_type_parent&gt;&lt;attributes/&gt;&lt;comment/&gt;&lt;compiled_snapshot&gt;c1806bf4a70323008299b39f087901cb&lt;/compiled_snapshot&gt;&lt;display_text/&gt;&lt;flow display_value="Incident Auto-Processing Workflow"&gt;c1d3483183dd3610da1b9730ceaad374&lt;/flow&gt;&lt;generation_source/&gt;&lt;order&gt;2&lt;/order&gt;&lt;parent_ui_id/&gt;&lt;sys_class_name&gt;sys_hub_action_instance_v2&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2025-11-19 07:05:43&lt;/sys_created_on&gt;&lt;sys_id&gt;c5d3483183dd3610da1b9730ceaad39d&lt;/sys_id&gt;&lt;sys_mod_count&gt;1&lt;/sys_mod_count&gt;&lt;sys_scope display_value="Global"&gt;global&lt;/sys_scope&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2025-11-19 07:05:43&lt;/sys_updated_on&gt;&lt;ui_id&gt;0a4877d2-e8e1-4c38-a66a-e26227aa33b6&lt;/ui_id&gt;&lt;updation_source/&gt;&lt;values&gt;H4sIAAAAAAAA/+1YbW/iOBD+K758pjSFAqXfelS9rdTtnha0q9N2hRzHIb46cc5xynKI/37jOK9AaWhZbavrt2Q8Hj8zfh6Pk29Li7nWuXXqntl9xzvFA7vb6dr2WWc4dLpDzz4bDO0T4lotK8QBBU9JiZD6/QHzRBuWy5GkWFF3etImiZQ0VKsVjLssjjhefMncwEJ8xl0Yt86/fW9ZEZYQUVFpnS/XhppC4tihHFwnWM6oQp9zaOtQ1SLS764gSQDwpiw33mQBLrMRdH0JIzBJo7JbFv2haOhSgONhHtOWFeDQxUrIRWGB3N1PIS8NPgsVhLyIY0EY1CVGyqeIBphxNGfKRxgZYG1Lx/sRs38BXLejQ3kUakA0VhYS5gIiq2KeZiWF4ety2LvECo+VTIhKZFFpwQiNTTVd6uGEq1HVZhw+RYqJ0ExR2OH5bMGTILw1RbSKAJWdTGIAQyNdG50sLA6Je2NfzD/nYK9YmFYxqwoXBPPizRtTLIl/xSjXWx0mgQO+LQsrJZmTKA0TSMHBq1xnmkLVa4En5TTdygBHEQtn00iKB5YuCPCD9ozDS9vjYg7zYzYL25joXNuwe7h9BfbL1PwFS6YT/whhYPKqZcWLeMRxHJfpQ/2n/yQavSlGHY6ePU0JpycTySJ1AUs90CzZVSuT2MlwF5/d05K3lZilzCqEWFNWhQv7KawBolJhmh3bEWbq2rDdVOeiWzOQaetkT20ZhmXSmoCelJG8URJSGbxCTmd2XU6PyOh1yKcQRWP91HXyc7QAJImnhtBZbuniz9DIU8qw+33H6Tu9Qbfk4ZB47sDx+nhAuiXv5nCeygDL+2l6nlbkcbKpi+yk2E8TDbDkmgDd8cSl6GsOahfOTCSOEHCohesKAaTHV2l1C4V0XtR9DDWREgg2ky+g5xSQtLHsSMrHCrEYxbBbbTQRiGVZVWa00EIkKEhiBW4KRmriq7Wx09eru4wOmfVyK1fehDAPL8De7kaAS2Jjf6rE7stfG+rBqYRLVjul2GqFNrXZeN5+6m2QSNHRxGZWmUhj2MNwtqbRcW7M9NndrU/TsDbkWWlQ9uuVyltRggbOWcBSQhgNH0wcuVGjN/yAh20iWhUycneyj9o1whFSkdEBPpcaLJ5TfzTaRLIP9U+f15reuf9WuF9+s+z8Bqf9Go+cQ1O6weo5pX9f47SzN6l776T+n5C6t5tWpEakOHH+pkRViJ1/bqPlsni8TX9gwI3lgtyHYs6pO6Pu41/qTabuefF5OqdcKuMio21Z7iOZ/vsV6Jcr5vDywDup5HXq56xwFxVt3CW23SUR0piPFAsXAaFSCOVAYe7TQffOujNu9APlXIAURum9P/1BBHcpE+I4Mj534V4h/xKJRPmfMuTjGDmUhoiLGYgKATUR1AmKCC9KL32RvqV/fv+QIolWq/aL1l9T9fk2oZuAjjQzYFPTvYCd1t5ALqlQxbju/6dkQjK10M75c+7zTNBfKZozzlESgTtNv/VjDYMvXlaMiY/Dex2uVU/heoLGVD6ANHWi9/U1Ng/NbM0aZ4ztt6MjdHRkBpqx6Fks2bJYc948xostQR9lCjrexpUtEXawJ49R4c+WAE8y6rmMeYwROaynOLFfN2xwhBUXR3OAbZxoWR/0VcDXuuCHycebsgcOXnht7Pd63f57F3zxvTGaux1XiijKcjvw3fH7fzvs/UMpHQAA&lt;/values&gt;&lt;/sys_hub_action_instance_v2&gt;&lt;sys_hub_alias_mapping action="delete_multiple" query="source_id=c5d3483183dd3610da1b9730ceaad39d"/&gt;&lt;sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=c1d3483183dd3610da1b9730ceaad374"/&gt;&lt;sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=c1d3483183dd3610da1b9730ceaad374"/&gt;&lt;sys_hub_pill_compound action="delete_multiple" query="attached_to=c1d3483183dd3610da1b9730ceaad374"/&gt;&lt;sys_hub_flow_variable action="delete_multiple" query="model=c1d3483183dd3610da1b9730ceaad374"/&gt;&lt;sys_documentation action="INSERT_OR_UPDATE"&gt;&lt;element&gt;table_name&lt;/element&gt;&lt;help/&gt;&lt;hint/&gt;&lt;label&gt;Table Name&lt;/label&gt;&lt;language&gt;en&lt;/language&gt;&lt;name&gt;var__m_sys_hub_flow_input_c1d3483183dd3610da1b9730ceaad374&lt;/name&gt;&lt;plural/&gt;&lt;sys_class_name&gt;sys_documentation&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2025-11-19 07:05:43&lt;/sys_created_on&gt;&lt;sys_id&gt;09d3483183dd3610da1b9730ceaad38f&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_name/&gt;&lt;sys_package display_value="Global" source="global"&gt;global&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Global"&gt;global&lt;/sys_scope&gt;&lt;sys_update_name/&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2025-11-19 07:05:43&lt;/sys_updated_on&gt;&lt;url/&gt;&lt;url_target/&gt;&lt;/sys_documentation&gt;&lt;sys_documentation action="INSERT_OR_UPDATE"&gt;&lt;element&gt;current&lt;/element&gt;&lt;help/&gt;&lt;hint/&gt;&lt;label&gt;Record&lt;/label&gt;&lt;language&gt;en&lt;/language&gt;&lt;name&gt;var__m_sys_hub_flow_input_c1d3483183dd3610da1b9730ceaad374&lt;/name&gt;&lt;plural/&gt;&lt;sys_class_name&gt;sys_documentation&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2025-11-19 07:05:43&lt;/sys_created_on&gt;&lt;sys_id&gt;81d3483183dd3610da1b9730ceaad385&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_name/&gt;&lt;sys_package display_value="Global" source="global"&gt;global&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Global"&gt;global&lt;/sys_scope&gt;&lt;sys_update_name/&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2025-11-19 07:05:43&lt;/sys_updated_on&gt;&lt;url/&gt;&lt;url_target/&gt;&lt;/sys_documentation&gt;&lt;sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_c1d3483183dd3610da1b9730ceaad374"/&gt;&lt;sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_c1d3483183dd3610da1b9730ceaad374"/&gt;&lt;sys_hub_flow action="UPDATE"&gt;&lt;sys_id&gt;cfb004b9839d3610da1b9730ceaad32f&lt;/sys_id&gt;&lt;latest_snapshot&gt;c1d3483183dd3610da1b9730ceaad374&lt;/latest_snapshot&gt;&lt;compiler_build&gt;glide-zurich-07-01-2025__patch3-10-16-2025_10-24-2025_0919.zip&lt;/compiler_build&gt;&lt;version_record/&gt;&lt;/sys_hub_flow&gt;&lt;sys_flow_trigger_plan action="delete_multiple" query="plan_id=cfb004b9839d3610da1b9730ceaad32f^sys_idNOT IN05d3483183dd3610da1b9730ceaad3d2"/&gt;&lt;sys_flow_trigger_plan action="INSERT_OR_UPDATE"&gt;&lt;binding_strategy&gt;com.snc.process_flow.engine.binding.OncePerRecord&lt;/binding_strategy&gt;&lt;plan&gt;{"type":"PlanProxy","persistor":{"@class":".ChunkingPlanPersistor","table":"sys_flow_trigger_plan","id":"05d3483183dd3610da1b9730ceaad3d2","name":"plan","plan_signature":null}}&lt;/plan&gt;&lt;plan_id&gt;cfb004b9839d3610da1b9730ceaad32f&lt;/plan_id&gt;&lt;snapshot&gt;72094cb983dd3610da1b9730ceaad3ef&lt;/snapshot&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2025-11-19 07:05:44&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;05d3483183dd3610da1b9730ceaad3d2&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_overrides/&gt;&lt;sys_scope/&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2025-11-19 07:05:44&lt;/sys_updated_on&gt;&lt;trigger display_value=""&gt;c9d3483183dd3610da1b9730ceaad3c1&lt;/trigger&gt;&lt;/sys_flow_trigger_plan&gt;&lt;sys_flow_subflow_plan action="delete_multiple" query="plan_id=cfb004b9839d3610da1b9730ceaad32f"/&gt;&lt;/record_update&gt;</payload>
+<payload_hash>223641578</payload_hash>
+<remote_update_set display_value="Portfolio #1 - Advanced Incident Management">cdd8255a83197a10da1b9730ceaad33b</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2025-11-21 03:43:58</sys_created_on>
+<sys_id>05d8255a83197a10da1b9730ceaad33d</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>19a9b36cdaa0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2025-11-21 03:43:58</sys_updated_on>
+<table/>
+<target_name>Incident Auto-Processing Workflow</target_name>
+<type>Flow</type>
+<update_domain>global</update_domain>
+<update_guid>5ac5dc752c517610652555131bc3fb49</update_guid>
+<update_guid_history>5ac5dc752c517610652555131bc3fb49:223641578,7ed2d0fd9711761068ee7d37130521b5:1150050858,a87988f9b2dd361053545bb4fd1890d8:553209370,99d34831cbdd36106fc47d4a47fbd6e7:-231809709,bcd3483118dd36105949fc082e894e55:23831904,f5a3c0316edd3610889367113a433db2:-720829529,4d3384fddf9d3610f01d6086a1347127:1533770559,5362487d0a9d3610216a5bc5e2c8655e:-1625195792,f252847d549d3610a0892458282ffea5:1853795412,fa3144f9719d36107daeb9f667d7c018:2128573574,33e0c8b9799d361078797f415560096b:-2023364197,51d008b9f89d3610aaf90f00e24bbd7d:615181821,0fb004b9dd9d3610c537852685a6b849:1365267840</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_ws_operation_2ce512c683ddf610da1b9730ceaad3d8</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="sys_ws_operation"&gt;&lt;sys_ws_operation action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;consumes&gt;application/json,application/xml,text/xml&lt;/consumes&gt;&lt;consumes_customized&gt;false&lt;/consumes_customized&gt;&lt;default_operation_uri/&gt;&lt;enforce_acl/&gt;&lt;http_method&gt;POST&lt;/http_method&gt;&lt;name&gt;Create Incident from Alert&lt;/name&gt;&lt;operation_script&gt;&lt;![CDATA[(function process(/*RESTAPIRequest*/ request, /*RESTAPIResponse*/ response) {
+    
+    var requestBody = request.body.data;
+    
+    // Validate input
+    if (!requestBody.alert_message || !requestBody.severity) {
+        response.setStatus(400);
+        response.setBody({
+            error: 'Missing required fields: alert_message, severity'
+        });
+        return;
+    }
+    
+    // Create incident
+    var incident = new GlideRecord('incident');
+    incident.initialize();
+    incident.short_description = requestBody.alert_message;
+    incident.description = requestBody.alert_details || '';
+    incident.caller_id = 'System Administrator'; // Or use a service account
+    
+    // Map severity to priority
+    switch(requestBody.severity.toLowerCase()) {
+        case 'critical':
+            incident.priority = 1;
+            break;
+        case 'high':
+            incident.priority = 2;
+            break;
+        case 'medium':
+            incident.priority = 3;
+            break;
+        default:
+            incident.priority = 4;
+    }
+    
+    incident.category = 'inquiry';
+    incident.u_source = 'External Monitoring Tool';
+    
+    var incidentSysId = incident.insert();
+    
+    if (incidentSysId) {
+        response.setStatus(201);
+        response.setBody({
+            success: true,
+            incident_number: incident.number.toString(),
+            incident_sys_id: incidentSysId
+        });
+    } else {
+        response.setStatus(500);
+        response.setBody({
+            error: 'Failed to create incident'
+        });
+    }
+    
+})(request, response);
+]]&gt;&lt;/operation_script&gt;&lt;operation_uri&gt;/api/1869994/create_incident_from_alert/create-from-alert&lt;/operation_uri&gt;&lt;produces&gt;application/json,application/xml,text/xml&lt;/produces&gt;&lt;produces_customized&gt;false&lt;/produces_customized&gt;&lt;relative_path&gt;/create-from-alert&lt;/relative_path&gt;&lt;request_example/&gt;&lt;requires_acl_authorization&gt;true&lt;/requires_acl_authorization&gt;&lt;requires_authentication&gt;true&lt;/requires_authentication&gt;&lt;requires_snc_internal_role&gt;true&lt;/requires_snc_internal_role&gt;&lt;short_description/&gt;&lt;sys_class_name&gt;sys_ws_operation&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2025-11-20 12:23:28&lt;/sys_created_on&gt;&lt;sys_id&gt;2ce512c683ddf610da1b9730ceaad3d8&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_name&gt;Create Incident from Alert&lt;/sys_name&gt;&lt;sys_package display_value="Global" source="global"&gt;global&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Global"&gt;global&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_ws_operation_2ce512c683ddf610da1b9730ceaad3d8&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2025-11-20 12:23:28&lt;/sys_updated_on&gt;&lt;web_service_definition display_value="Create Incident from Alert"&gt;b195de0683ddf610da1b9730ceaad3f2&lt;/web_service_definition&gt;&lt;web_service_version/&gt;&lt;/sys_ws_operation&gt;&lt;sys_es_latest_script action="INSERT_OR_UPDATE"&gt;&lt;id&gt;2ce512c683ddf610da1b9730ceaad3d8&lt;/id&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2025-11-20 12:23:27&lt;/sys_created_on&gt;&lt;sys_id&gt;0d2692c683ddf610da1b9730ceaad31e&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2025-11-20 12:23:27&lt;/sys_updated_on&gt;&lt;table&gt;sys_ws_operation&lt;/table&gt;&lt;use_es_latest&gt;true&lt;/use_es_latest&gt;&lt;/sys_es_latest_script&gt;&lt;/record_update&gt;</payload>
+<payload_hash>-1504175505</payload_hash>
+<remote_update_set display_value="Portfolio #1 - Advanced Incident Management">cdd8255a83197a10da1b9730ceaad33b</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2025-11-21 03:43:58</sys_created_on>
+<sys_id>05d8255a83197a10da1b9730ceaad342</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>19aa1383b220000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2025-11-21 03:43:58</sys_updated_on>
+<table/>
+<target_name>Create Incident from Alert</target_name>
+<type>Scripted REST Resource</type>
+<update_domain>global</update_domain>
+<update_guid>9d265ac6dcddf610131b6b19b5bfecf5</update_guid>
+<update_guid_history>9d265ac6dcddf610131b6b19b5bfecf5:-1504175505</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_script_6c09899183997210da1b9730ceaad3ae</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update sys_domain="global" table="sys_script"&gt;&lt;sys_script action="INSERT_OR_UPDATE"&gt;&lt;abort_action&gt;false&lt;/abort_action&gt;&lt;access&gt;package_private&lt;/access&gt;&lt;action_delete&gt;false&lt;/action_delete&gt;&lt;action_insert&gt;true&lt;/action_insert&gt;&lt;action_query&gt;false&lt;/action_query&gt;&lt;action_update&gt;true&lt;/action_update&gt;&lt;active&gt;true&lt;/active&gt;&lt;add_message&gt;false&lt;/add_message&gt;&lt;advanced&gt;true&lt;/advanced&gt;&lt;change_fields&gt;false&lt;/change_fields&gt;&lt;client_callable&gt;false&lt;/client_callable&gt;&lt;collection&gt;incident&lt;/collection&gt;&lt;condition/&gt;&lt;description/&gt;&lt;execute_function&gt;false&lt;/execute_function&gt;&lt;filter_condition table="incident"&gt;priority=1^EQ&lt;item display_value="1 - Critical" endquery="false" field="priority" goto="false" newquery="false" operator="=" or="false" value="1"/&gt;&lt;item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/&gt;&lt;/filter_condition&gt;&lt;is_rest&gt;false&lt;/is_rest&gt;&lt;message/&gt;&lt;name&gt;Auto-Assign Critical Incidents&lt;/name&gt;&lt;order&gt;100&lt;/order&gt;&lt;priority&gt;100&lt;/priority&gt;&lt;rest_method/&gt;&lt;rest_method_text/&gt;&lt;rest_service/&gt;&lt;rest_service_text/&gt;&lt;rest_variables/&gt;&lt;role_conditions/&gt;&lt;script&gt;&lt;![CDATA[(function executeRule(current, previous /*null when async*/) {
+    
+    // Check if priority is Critical and assignment group is empty
+    if (current.priority == '1' &amp;&amp; current.assignment_group.nil()) {
+        
+        // Find the Network support group
+        var group = new GlideRecord('sys_user_group');
+        group.addQuery('name', 'Network');
+        group.query();
+        
+        if (group.next()) {
+            current.assignment_group = group.getUniqueValue();
+            gs.addInfoMessage('Critical incident auto-assigned to Network team');
+        }
+    }
+    
+})(current, previous);
+]]&gt;&lt;/script&gt;&lt;sys_class_name&gt;sys_script&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2025-11-17 22:53:33&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;6c09899183997210da1b9730ceaad3ae&lt;/sys_id&gt;&lt;sys_mod_count&gt;1&lt;/sys_mod_count&gt;&lt;sys_name&gt;Auto-Assign Critical Incidents&lt;/sys_name&gt;&lt;sys_overrides/&gt;&lt;sys_package display_value="Global" source="global"&gt;global&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Global"&gt;global&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_script_6c09899183997210da1b9730ceaad3ae&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2025-11-17 22:55:24&lt;/sys_updated_on&gt;&lt;template/&gt;&lt;when&gt;before&lt;/when&gt;&lt;/sys_script&gt;&lt;sys_translated_text action="delete_multiple" query="documentkey=6c09899183997210da1b9730ceaad3ae"/&gt;&lt;sys_es_latest_script action="INSERT_OR_UPDATE"&gt;&lt;id&gt;6c09899183997210da1b9730ceaad3ae&lt;/id&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2025-11-17 22:53:32&lt;/sys_created_on&gt;&lt;sys_id&gt;a19941d183997210da1b9730ceaad374&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2025-11-17 22:53:32&lt;/sys_updated_on&gt;&lt;table&gt;sys_script&lt;/table&gt;&lt;use_es_latest&gt;true&lt;/use_es_latest&gt;&lt;/sys_es_latest_script&gt;&lt;/record_update&gt;</payload>
+<payload_hash>1600552555</payload_hash>
+<remote_update_set display_value="Portfolio #1 - Advanced Incident Management">cdd8255a83197a10da1b9730ceaad33b</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2025-11-21 03:43:58</sys_created_on>
+<sys_id>09d8255a83197a10da1b9730ceaad33e</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>19a9407b5f30000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2025-11-21 03:43:58</sys_updated_on>
+<table>incident</table>
+<target_name>Auto-Assign Critical Incidents</target_name>
+<type>Business Rule</type>
+<update_domain>global</update_domain>
+<update_guid>b00a4915c19972109608cac21e99abee</update_guid>
+<update_guid_history>b00a4915c19972109608cac21e99abee:1600552555,f1994dd135997210819ca1c52b05241c:-1920330249</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_script_client_63216aa183d13610da1b9730ceaad363</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update sys_domain="global" table="sys_script_client"&gt;&lt;sys_script_client action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;applies_extended&gt;false&lt;/applies_extended&gt;&lt;condition/&gt;&lt;description/&gt;&lt;field&gt;assignment_group&lt;/field&gt;&lt;global&gt;true&lt;/global&gt;&lt;isolate_script&gt;true&lt;/isolate_script&gt;&lt;messages/&gt;&lt;name&gt;Validate Assignment Group Active Status&lt;/name&gt;&lt;order/&gt;&lt;script&gt;&lt;![CDATA[function onChange(control, oldValue, newValue, isLoading) {
+    if (isLoading || newValue == '') {
+        return;
+    }
+    
+    // Check if selected group is active
+    var gr = new GlideRecord('sys_user_group');
+    if (gr.get(newValue)) {
+        if (gr.active == false) {
+            g_form.showErrorBox('assignment_group', 'Selected group is inactive. Please choose an active group.');
+            g_form.clearValue('assignment_group');
+        }
+    }
+}
+]]&gt;&lt;/script&gt;&lt;sys_class_name&gt;sys_script_client&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2025-11-18 23:56:00&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;63216aa183d13610da1b9730ceaad363&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_name&gt;Validate Assignment Group Active Status&lt;/sys_name&gt;&lt;sys_overrides/&gt;&lt;sys_package display_value="Global" source="global"&gt;global&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Global"&gt;global&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_script_client_63216aa183d13610da1b9730ceaad363&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2025-11-18 23:56:00&lt;/sys_updated_on&gt;&lt;table&gt;incident&lt;/table&gt;&lt;type&gt;onChange&lt;/type&gt;&lt;ui_type&gt;0&lt;/ui_type&gt;&lt;view/&gt;&lt;/sys_script_client&gt;&lt;/record_update&gt;</payload>
+<payload_hash>826005967</payload_hash>
+<remote_update_set display_value="Portfolio #1 - Advanced Incident Management">cdd8255a83197a10da1b9730ceaad33b</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2025-11-21 03:43:58</sys_created_on>
+<sys_id>0dd8255a83197a10da1b9730ceaad33f</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>19a99658bd10000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2025-11-21 03:43:58</sys_updated_on>
+<table>incident</table>
+<target_name>Validate Assignment Group Active Status</target_name>
+<type>Client Script</type>
+<update_domain>global</update_domain>
+<update_guid>5671a2e1a6d13610e3f8ac38be5f9048</update_guid>
+<update_guid_history>5671a2e1a6d13610e3f8ac38be5f9048:826005967</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>DELETE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_script_client_f76a069d8351b210da1b9730ceaad304</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update sys_domain="global" table="sys_script_client"&gt;&lt;sys_script_client action="DELETE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;applies_extended&gt;false&lt;/applies_extended&gt;&lt;condition/&gt;&lt;description/&gt;&lt;field&gt;assignment_group&lt;/field&gt;&lt;global&gt;true&lt;/global&gt;&lt;isolate_script&gt;true&lt;/isolate_script&gt;&lt;messages/&gt;&lt;name&gt;Validate Assignment Group Active Status&lt;/name&gt;&lt;order/&gt;&lt;script&gt;&lt;![CDATA[function onChange(control, oldValue, newValue, isLoading) {
+    if (isLoading || newValue == '') {
+        return;
+    }
+    
+    // Check if selected group is active
+    var gr = new GlideRecord('sys_user_group');
+    if (gr.get(newValue)) {
+        if (gr.active == false) {
+            g_form.showErrorBox('assignment_group', 'Selected group is inactive. Please choose an active group.');
+            g_form.clearValue('assignment_group');
+        }
+    }
+}
+]]&gt;&lt;/script&gt;&lt;sys_class_name&gt;sys_script_client&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2025-11-18 03:38:07&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;f76a069d8351b210da1b9730ceaad304&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_name&gt;Validate Assignment Group Active Status&lt;/sys_name&gt;&lt;sys_overrides/&gt;&lt;sys_package display_value="Global" source="global"&gt;global&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Global"&gt;global&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_script_client_f76a069d8351b210da1b9730ceaad304&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2025-11-18 03:38:07&lt;/sys_updated_on&gt;&lt;table&gt;incident&lt;/table&gt;&lt;type&gt;onChange&lt;/type&gt;&lt;ui_type&gt;0&lt;/ui_type&gt;&lt;view/&gt;&lt;/sys_script_client&gt;&lt;/record_update&gt;</payload>
+<payload_hash>-1570680741</payload_hash>
+<remote_update_set display_value="Portfolio #1 - Advanced Incident Management">cdd8255a83197a10da1b9730ceaad33b</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2025-11-21 03:43:58</sys_created_on>
+<sys_id>41d8255a83197a10da1b9730ceaad340</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>19a9acc08c60000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2025-11-21 03:43:58</sys_updated_on>
+<table>incident</table>
+<target_name>Validate Assignment Group Active Status</target_name>
+<type>Client Script</type>
+<update_domain>global</update_domain>
+<update_guid>0a1bf3edcd5d3610a7e3e58d8ac80ed0</update_guid>
+<update_guid_history>0a1bf3edcd5d3610a7e3e58d8ac80ed0:-1570680741,9aba0e9dd151b210cd991c1acb2efc98:826005967</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>DELETE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_ux_screen_type_d2d1ec1283117a10da1b9730ceaad3df</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_screen_type"><sys_ux_screen_type action="DELETE"><description/><name>Incident Management Dashboard</name><sys_class_name>sys_ux_screen_type</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-11-20 22:33:51</sys_created_on><sys_id>d2d1ec1283117a10da1b9730ceaad3df</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Incident Management Dashboard</sys_name><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sys_ux_screen_type_d2d1ec1283117a10da1b9730ceaad3df</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-11-20 22:33:51</sys_updated_on></sys_ux_screen_type><sys_translated_text action="delete_multiple" query="documentkey=d2d1ec1283117a10da1b9730ceaad3df"/></record_update>]]></payload>
+<payload_hash>-1974829889</payload_hash>
+<remote_update_set display_value="Portfolio #1 - Advanced Incident Management">cdd8255a83197a10da1b9730ceaad33b</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2025-11-21 03:43:58</sys_created_on>
+<sys_id>45d8255a83197a10da1b9730ceaad341</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>19aa36ade170000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2025-11-21 03:43:58</sys_updated_on>
+<table/>
+<target_name>Incident Management Dashboard</target_name>
+<type>UX Screen Collection</type>
+<update_domain>global</update_domain>
+<update_guid>57c2a4d2cd117a10c174d5f126e97777</update_guid>
+<update_guid_history>57c2a4d2cd117a10c174d5f126e97777:-1974829889,12d1ec122f117a10df61847157fbb4e3:-2007836085</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_report_2010a68a83113a10da1b9730ceaad3ce</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_report"><sys_report action="INSERT_OR_UPDATE"><active>true</active><additional_groupby>assignment_group</additional_groupby><aggregate>COUNT</aggregate><aggregation_source>no_override</aggregation_source><allow_data_label_overlap>false</allow_data_label_overlap><apply_alias>false</apply_alias><axis_max_color display_value="UI14 Blue Light">b0d449b3d7332100fa6c0c12ce610383</axis_max_color><axis_min_color display_value="White">65b303c7a9fe3dba00629aff95ee3597</axis_min_color><bar_unstack>false</bar_unstack><calendar/><chart_background_color/><chart_border_color/><chart_border_radius>0</chart_border_radius><chart_border_width>1</chart_border_width><chart_height>450</chart_height><chart_size>large</chart_size><chart_subtitle/><chart_subtitle_color/><chart_subtitle_size>14</chart_subtitle_size><chart_subtitle_style>normal</chart_subtitle_style><chart_title/><chart_title_color display_value="Black">65b30218a9fe3dba0120df8611520d97</chart_title_color><chart_title_size>16</chart_title_size><chart_title_style>normal</chart_title_style><chart_title_x_position>0</chart_title_x_position><chart_title_y_position>0</chart_title_y_position><chart_width>600</chart_width><color display_value="Default Color">de699435d7033100b4964ebfae610331</color><color_palette display_value="Default UI14">aa558ab3d7732100fa6c0c12ce610377</color_palette><colors/><column/><compute_percent>aggregate</compute_percent><content/><created_by_user display_value="System Administrator">6816f79cc0a8016401c5a33be04be441</created_by_user><custom_chart_size>false</custom_chart_size><custom_chart_title_position>false</custom_chart_title_position><custom_config>{"transforms":[{"transform":{"transform":"Reference","name":"chart-subjects"}}]}</custom_config><decimal_precision>2</decimal_precision><description/><direction>minimize</direction><display_column_lines>false</display_column_lines><display_grid>false</display_grid><display_row_lines>false</display_row_lines><donut_width_percent>30</donut_width_percent><end_time/><exp_report_attrs>true</exp_report_attrs><field>assignment_group</field><field_list>number,opened_at,short_description,caller_id,priority,state,category,assignment_group,assigned_to,sys_updated_on,sys_updated_by</field_list><filter/><formatting_configuration>{"table":"incident","stringFormattingProperties":{},"durationFormattingProperties":{},"dateFormattingProperties":{},"numberFormattingProperties":{}}</formatting_configuration><from/><funnel_neck_percent>30</funnel_neck_percent><gauge_autoscale>true</gauge_autoscale><group/><import_table/><interval>year</interval><is_published>false</is_published><is_real_time>false</is_real_time><is_scheduled>false</is_scheduled><legend_align_columns>true</legend_align_columns><legend_background_color/><legend_border_color/><legend_border_radius>0</legend_border_radius><legend_border_width>1</legend_border_width><legend_horizontal_alignment>center</legend_horizontal_alignment><legend_items_left_align>false</legend_items_left_align><legend_vertical_alignment>bottom</legend_vertical_alignment><list_ui_view/><location_field/><lower_limit/><map display_value="World">93b8a3a2d7101200bd4a4ebfae61033a</map><map_source/><no_bulk_migration>true</no_bulk_migration><orderby_list/><other_threshold>-2</other_threshold><others>true</others><page_hdrftr/><pivot_expanded>true</pivot_expanded><report_drilldown/><report_source/><roles/><row/><sc_groupby_item_id/><sc_groupby_variable_id/><sc_stackby_item_id/><sc_stackby_variable_id/><score_color display_value="Black">65b30218a9fe3dba0120df8611520d97</score_color><series_name_text/><set_color>one_color</set_color><show_chart_border>false</show_chart_border><show_chart_data_label>false</show_chart_data_label><show_chart_title>report</show_chart_title><show_chart_total>false</show_chart_total><show_data_label_position_middle>false</show_data_label_position_middle><show_empty>false</show_empty><show_geographical_label>false</show_geographical_label><show_legend>true</show_legend><show_legend_border>false</show_legend_border><show_marker>false</show_marker><show_zero>false</show_zero><source_type>table</source_type><start_time/><style_config/><sumfield/><sys_class_name>sys_report</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-11-20 13:06:50</sys_created_on><sys_id>2010a68a83113a10da1b9730ceaad3ce</sys_id><sys_mod_count>2</sys_mod_count><sys_name>MTTR Report</sys_name><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sys_report_2010a68a83113a10da1b9730ceaad3ce</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-11-20 13:08:24</sys_updated_on><table>incident</table><title>MTTR Report</title><title_horizontal_alignment>center</title_horizontal_alignment><title_vertical_alignment>top</title_vertical_alignment><to/><trend_field/><type>list</type><upper_limit/><use_color_heatmap>false</use_color_heatmap><use_null_in_trend>false</use_null_in_trend><user>6816f79cc0a8016401c5a33be04be441</user><x_axis_allow_decimals>true</x_axis_allow_decimals><x_axis_display_grid>false</x_axis_display_grid><x_axis_grid_color display_value="LightGrey">65b30308a9fe3dba01ebaa03e87e7cd3</x_axis_grid_color><x_axis_grid_dotted>false</x_axis_grid_dotted><x_axis_grid_width>1</x_axis_grid_width><x_axis_label_bold>false</x_axis_label_bold><x_axis_label_color/><x_axis_label_size>11</x_axis_label_size><x_axis_label_tilt>0</x_axis_label_tilt><x_axis_opposite>false</x_axis_opposite><x_axis_title/><x_axis_title_bold>true</x_axis_title_bold><x_axis_title_color display_value="Black">65b30218a9fe3dba0120df8611520d97</x_axis_title_color><x_axis_title_size>12</x_axis_title_size><y_axis_allow_decimals>true</y_axis_allow_decimals><y_axis_display_grid>true</y_axis_display_grid><y_axis_from/><y_axis_grid_color display_value="LightGrey">65b30308a9fe3dba01ebaa03e87e7cd3</y_axis_grid_color><y_axis_grid_dotted>false</y_axis_grid_dotted><y_axis_grid_width>1</y_axis_grid_width><y_axis_label_bold>false</y_axis_label_bold><y_axis_label_color/><y_axis_label_size>11</y_axis_label_size><y_axis_label_tilt>0</y_axis_label_tilt><y_axis_opposite>false</y_axis_opposite><y_axis_title/><y_axis_title_bold>true</y_axis_title_bold><y_axis_title_color display_value="Black">65b30218a9fe3dba0120df8611520d97</y_axis_title_color><y_axis_title_size>12</y_axis_title_size><y_axis_to/></sys_report></record_update>]]></payload>
+<payload_hash>171986232</payload_hash>
+<remote_update_set display_value="Portfolio #1 - Advanced Incident Management">cdd8255a83197a10da1b9730ceaad33b</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2025-11-21 03:43:58</sys_created_on>
+<sys_id>49d8255a83197a10da1b9730ceaad33d</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>19aa1615ee90000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2025-11-21 03:43:58</sys_updated_on>
+<table>incident</table>
+<target_name>MTTR Report</target_name>
+<type>Report</type>
+<update_domain>global</update_domain>
+<update_guid>5360e6ca8a113a1075a853941642b4c5</update_guid>
+<update_guid_history>5360e6ca8a113a1075a853941642b4c5:171986232,91102e8a29113a1037d8ff80939003ea:-223849597,6410a68ac3113a100e7aed80ec9492d6:-1542505860</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_ws_operation_f1310ece831df610da1b9730ceaad336</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="sys_ws_operation"&gt;&lt;sys_ws_operation action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;consumes&gt;application/json,application/xml,text/xml&lt;/consumes&gt;&lt;consumes_customized&gt;false&lt;/consumes_customized&gt;&lt;default_operation_uri/&gt;&lt;enforce_acl/&gt;&lt;http_method&gt;GET&lt;/http_method&gt;&lt;name&gt;Get Critical Incidents&lt;/name&gt;&lt;operation_script&gt;&lt;![CDATA[(function process(/*RESTAPIRequest*/ request, /*RESTAPIResponse*/ response) {
+    
+    var incidents = [];
+    
+    var gr = new GlideRecord('incident');
+    gr.addQuery('priority', '1');
+    gr.addQuery('state', 'IN', '1,2,3'); // New, In Progress, On Hold
+    //gr.addEncodedQuery('opened_atONLast 24 hours@javascript:gs.beginningOfLast24Hours()@javascript:gs.endOfLast24Hours()');
+    gr.query();
+    
+    while (gr.next()) {
+        incidents.push({
+            number: gr.number.toString(),
+            short_description: gr.short_description.toString(),
+            priority: gr.priority.getDisplayValue(),
+            state: gr.state.getDisplayValue(),
+            assignment_group: gr.assignment_group.getDisplayValue(),
+            opened_at: gr.opened_at.toString()
+        });
+    }
+    
+    response.setStatus(200);
+    response.setBody({
+        count: incidents.length,
+        incidents: incidents
+    });
+    
+})(request, response);
+]]&gt;&lt;/operation_script&gt;&lt;operation_uri&gt;/api/1869994/incident_management_api/critical-open&lt;/operation_uri&gt;&lt;produces&gt;application/json,application/xml,text/xml&lt;/produces&gt;&lt;produces_customized&gt;false&lt;/produces_customized&gt;&lt;relative_path&gt;/critical-open&lt;/relative_path&gt;&lt;request_example/&gt;&lt;requires_acl_authorization&gt;true&lt;/requires_acl_authorization&gt;&lt;requires_authentication&gt;true&lt;/requires_authentication&gt;&lt;requires_snc_internal_role&gt;true&lt;/requires_snc_internal_role&gt;&lt;short_description/&gt;&lt;sys_class_name&gt;sys_ws_operation&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2025-11-20 10:52:47&lt;/sys_created_on&gt;&lt;sys_id&gt;f1310ece831df610da1b9730ceaad336&lt;/sys_id&gt;&lt;sys_mod_count&gt;1&lt;/sys_mod_count&gt;&lt;sys_name&gt;Get Critical Incidents&lt;/sys_name&gt;&lt;sys_package display_value="Global" source="global"&gt;global&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Global"&gt;global&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_ws_operation_f1310ece831df610da1b9730ceaad336&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2025-11-20 11:59:39&lt;/sys_updated_on&gt;&lt;web_service_definition display_value="Incident Management API"&gt;f3bca10a8399f610da1b9730ceaad3f4&lt;/web_service_definition&gt;&lt;web_service_version/&gt;&lt;/sys_ws_operation&gt;&lt;sys_es_latest_script action="INSERT_OR_UPDATE"&gt;&lt;id&gt;f1310ece831df610da1b9730ceaad336&lt;/id&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2025-11-20 10:52:47&lt;/sys_created_on&gt;&lt;sys_id&gt;7c61ce028399f610da1b9730ceaad318&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2025-11-20 10:52:47&lt;/sys_updated_on&gt;&lt;table&gt;sys_ws_operation&lt;/table&gt;&lt;use_es_latest&gt;true&lt;/use_es_latest&gt;&lt;/sys_es_latest_script&gt;&lt;/record_update&gt;</payload>
+<payload_hash>1200567820</payload_hash>
+<remote_update_set display_value="Portfolio #1 - Advanced Incident Management">cdd8255a83197a10da1b9730ceaad33b</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2025-11-21 03:43:58</sys_created_on>
+<sys_id>49d8255a83197a10da1b9730ceaad342</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>19aa1226ca60000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2025-11-21 03:43:58</sys_updated_on>
+<table/>
+<target_name>Get Critical Incidents</target_name>
+<type>Scripted REST Resource</type>
+<update_domain>global</update_domain>
+<update_guid>50b0924ec99df61058c7dca632472afb</update_guid>
+<update_guid_history>50b0924ec99df61058c7dca632472afb:1200567820,0d61c2025f5df61014f1954a8b8d520c:-1073006228</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_script_86c346518351b210da1b9730ceaad3d6</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update sys_domain="global" table="sys_script"&gt;&lt;sys_script action="INSERT_OR_UPDATE"&gt;&lt;abort_action&gt;false&lt;/abort_action&gt;&lt;access&gt;package_private&lt;/access&gt;&lt;action_delete&gt;false&lt;/action_delete&gt;&lt;action_insert&gt;false&lt;/action_insert&gt;&lt;action_query&gt;false&lt;/action_query&gt;&lt;action_update&gt;true&lt;/action_update&gt;&lt;active&gt;true&lt;/active&gt;&lt;add_message&gt;false&lt;/add_message&gt;&lt;advanced&gt;true&lt;/advanced&gt;&lt;change_fields&gt;false&lt;/change_fields&gt;&lt;client_callable&gt;false&lt;/client_callable&gt;&lt;collection&gt;incident&lt;/collection&gt;&lt;condition/&gt;&lt;description/&gt;&lt;execute_function&gt;false&lt;/execute_function&gt;&lt;filter_condition/&gt;&lt;is_rest&gt;false&lt;/is_rest&gt;&lt;message/&gt;&lt;name&gt;SLA Auto-Escalation&lt;/name&gt;&lt;order&gt;100&lt;/order&gt;&lt;priority&gt;100&lt;/priority&gt;&lt;rest_method/&gt;&lt;rest_method_text/&gt;&lt;rest_service/&gt;&lt;rest_service_text/&gt;&lt;rest_variables/&gt;&lt;role_conditions/&gt;&lt;script&gt;&lt;![CDATA[(function executeRule(current, previous /*null when async*/) {
+    
+    // Check if incident is overdue (has breached SLA)
+    var slaQuery = new GlideRecord('task_sla');
+    slaQuery.addQuery('task', current.sys_id);
+    slaQuery.addQuery('stage', 'breached');
+    slaQuery.query();
+    
+    if (slaQuery.hasNext()) {
+        // Escalate priority if not already at highest
+        if (current.priority &gt; 1) {
+            var oldPriority = current.priority;
+            current.priority = parseInt(current.priority) - 1; // Increase priority
+            
+            gs.addInfoMessage('Priority escalated from ' + oldPriority + ' to ' + current.priority + ' due to SLA breach');
+        }
+        
+        // Set escalation flag
+        current.escalation = '1'; // 1 = Normal, 2 = Moderate, 3 = High
+    }
+    
+})(current, previous);
+]]&gt;&lt;/script&gt;&lt;sys_class_name&gt;sys_script&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2025-11-18 03:09:51&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;86c346518351b210da1b9730ceaad3d6&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_name&gt;SLA Auto-Escalation&lt;/sys_name&gt;&lt;sys_overrides/&gt;&lt;sys_package display_value="Global" source="global"&gt;global&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Global"&gt;global&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_script_86c346518351b210da1b9730ceaad3d6&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2025-11-18 03:09:51&lt;/sys_updated_on&gt;&lt;template/&gt;&lt;when&gt;before&lt;/when&gt;&lt;/sys_script&gt;&lt;sys_translated_text action="delete_multiple" query="documentkey=86c346518351b210da1b9730ceaad3d6"/&gt;&lt;sys_es_latest_script action="INSERT_OR_UPDATE"&gt;&lt;id&gt;86c346518351b210da1b9730ceaad3d6&lt;/id&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2025-11-18 03:09:50&lt;/sys_created_on&gt;&lt;sys_id&gt;04448e118351b210da1b9730ceaad3bc&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2025-11-18 03:09:50&lt;/sys_updated_on&gt;&lt;table&gt;sys_script&lt;/table&gt;&lt;use_es_latest&gt;true&lt;/use_es_latest&gt;&lt;/sys_es_latest_script&gt;&lt;/record_update&gt;</payload>
+<payload_hash>1450807841</payload_hash>
+<remote_update_set display_value="Portfolio #1 - Advanced Incident Management">cdd8255a83197a10da1b9730ceaad33b</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2025-11-21 03:43:58</sys_created_on>
+<sys_id>4dd8255a83197a10da1b9730ceaad33e</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>19a94f0aaec0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2025-11-21 03:43:58</sys_updated_on>
+<table>incident</table>
+<target_name>SLA Auto-Escalation</target_name>
+<type>Business Rule</type>
+<update_domain>global</update_domain>
+<update_guid>4444c2916951b21001fd5f1efbb0a1d9</update_guid>
+<update_guid_history>4444c2916951b21001fd5f1efbb0a1d9:1450807841</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_script_b71a58c68311f610da1b9730ceaad35c</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update sys_domain="global" table="sys_script"&gt;&lt;sys_script action="INSERT_OR_UPDATE"&gt;&lt;abort_action&gt;false&lt;/abort_action&gt;&lt;access&gt;package_private&lt;/access&gt;&lt;action_delete&gt;false&lt;/action_delete&gt;&lt;action_insert&gt;true&lt;/action_insert&gt;&lt;action_query&gt;false&lt;/action_query&gt;&lt;action_update&gt;true&lt;/action_update&gt;&lt;active&gt;true&lt;/active&gt;&lt;add_message&gt;false&lt;/add_message&gt;&lt;advanced&gt;true&lt;/advanced&gt;&lt;change_fields&gt;false&lt;/change_fields&gt;&lt;client_callable&gt;false&lt;/client_callable&gt;&lt;collection&gt;incident&lt;/collection&gt;&lt;condition/&gt;&lt;description/&gt;&lt;execute_function&gt;false&lt;/execute_function&gt;&lt;filter_condition/&gt;&lt;is_rest&gt;false&lt;/is_rest&gt;&lt;message/&gt;&lt;name&gt;Auto-Calculate Affected Users (IS)&lt;/name&gt;&lt;order&gt;100&lt;/order&gt;&lt;priority&gt;100&lt;/priority&gt;&lt;rest_method/&gt;&lt;rest_method_text/&gt;&lt;rest_service/&gt;&lt;rest_service_text/&gt;&lt;rest_variables/&gt;&lt;role_conditions/&gt;&lt;script&gt;&lt;![CDATA[(function executeRule(current, previous /*null when async*/) {
+    
+    if (!current.cmdb_ci.nil()) {
+        var utils = new IncidentHandler();
+		gs.log('BR#4 IC: ' + current.cmdb_ci.toString());
+        var affectedCount = utils.calculateAffectedUsers(current.cmdb_ci.toString());
+        
+        current.u_resolution_impact_score = affectedCount;
+        
+        if (affectedCount &gt;= 100 &amp;&amp; current.priority &gt; 2) {
+            current.priority = 2;
+            gs.addInfoMessage('Priority adjusted: ' + affectedCount + ' users affected');
+        }
+    }
+    
+})(current, previous);
+]]&gt;&lt;/script&gt;&lt;sys_class_name&gt;sys_script&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2025-11-20 03:22:42&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;b71a58c68311f610da1b9730ceaad35c&lt;/sys_id&gt;&lt;sys_mod_count&gt;2&lt;/sys_mod_count&gt;&lt;sys_name&gt;Auto-Calculate Affected Users (IS)&lt;/sys_name&gt;&lt;sys_overrides/&gt;&lt;sys_package display_value="Global" source="global"&gt;global&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Global"&gt;global&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_script_b71a58c68311f610da1b9730ceaad35c&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2025-11-20 09:03:59&lt;/sys_updated_on&gt;&lt;template/&gt;&lt;when&gt;before&lt;/when&gt;&lt;/sys_script&gt;&lt;sys_translated_text action="delete_multiple" query="documentkey=b71a58c68311f610da1b9730ceaad35c"/&gt;&lt;sys_es_latest_script action="INSERT_OR_UPDATE"&gt;&lt;id&gt;b71a58c68311f610da1b9730ceaad35c&lt;/id&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2025-11-20 03:22:42&lt;/sys_created_on&gt;&lt;sys_id&gt;f75adcc68311f610da1b9730ceaad37e&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2025-11-20 03:22:42&lt;/sys_updated_on&gt;&lt;table&gt;sys_script&lt;/table&gt;&lt;use_es_latest&gt;true&lt;/use_es_latest&gt;&lt;/sys_es_latest_script&gt;&lt;/record_update&gt;</payload>
+<payload_hash>-512057181</payload_hash>
+<remote_update_set display_value="Portfolio #1 - Advanced Incident Management">cdd8255a83197a10da1b9730ceaad33b</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2025-11-21 03:43:58</sys_created_on>
+<sys_id>81d8255a83197a10da1b9730ceaad33f</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>19aa0819a0a0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2025-11-21 03:43:58</sys_updated_on>
+<table>incident</table>
+<target_name>Auto-Calculate Affected Users (IS)</target_name>
+<type>Business Rule</type>
+<update_domain>global</update_domain>
+<update_guid>0778edcec859f61097365e634f799570</update_guid>
+<update_guid_history>0778edcec859f61097365e634f799570:-512057181,2c92240ab851f6101a91686b0da3ada1:-1294932726,c86ad00af411f610b17f3938ba0b2a39:-201672527</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_documentation_incident_u_root_cause_analysis_en</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_documentation element="u_root_cause_analysis" label="Root Cause Analysis" language="en" table="incident"><sys_documentation action="INSERT_OR_UPDATE"><element>u_root_cause_analysis</element><help/><hint/><label>Root Cause Analysis</label><language>en</language><name>incident</name><plural>Root Cause Analysis</plural><sys_class_name>sys_documentation</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-11-17 22:49:45</sys_created_on><sys_id>4ab8419183997210da1b9730ceaad30b</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Root Cause Analysis</sys_name><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sys_documentation_incident_u_root_cause_analysis_en</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-11-17 22:49:45</sys_updated_on><url/><url_target/></sys_documentation></sys_documentation></record_update>]]></payload>
+<payload_hash>977043304</payload_hash>
+<remote_update_set display_value="Portfolio #1 - Advanced Incident Management">cdd8255a83197a10da1b9730ceaad33b</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2025-11-21 03:43:58</sys_created_on>
+<sys_id>85d8255a83197a10da1b9730ceaad33c</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>19a94028d990000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2025-11-21 03:43:58</sys_updated_on>
+<table>incident</table>
+<target_name>Incident.Root Cause Analysis</target_name>
+<type>Field Label</type>
+<update_domain>global</update_domain>
+<update_guid>d6b84191a69972108ac45479ff3c4569</update_guid>
+<update_guid_history>d6b84191a69972108ac45479ff3c4569:977043304</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_script_e06486918351b210da1b9730ceaad300</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update sys_domain="global" table="sys_script"&gt;&lt;sys_script action="INSERT_OR_UPDATE"&gt;&lt;abort_action&gt;false&lt;/abort_action&gt;&lt;access&gt;package_private&lt;/access&gt;&lt;action_delete&gt;false&lt;/action_delete&gt;&lt;action_insert&gt;false&lt;/action_insert&gt;&lt;action_query&gt;false&lt;/action_query&gt;&lt;action_update&gt;true&lt;/action_update&gt;&lt;active&gt;true&lt;/active&gt;&lt;add_message&gt;false&lt;/add_message&gt;&lt;advanced&gt;true&lt;/advanced&gt;&lt;change_fields&gt;false&lt;/change_fields&gt;&lt;client_callable&gt;false&lt;/client_callable&gt;&lt;collection&gt;incident&lt;/collection&gt;&lt;condition/&gt;&lt;description/&gt;&lt;execute_function&gt;false&lt;/execute_function&gt;&lt;filter_condition/&gt;&lt;is_rest&gt;false&lt;/is_rest&gt;&lt;message/&gt;&lt;name&gt;Prevent Closure Without Root Cause&lt;/name&gt;&lt;order&gt;100&lt;/order&gt;&lt;priority&gt;100&lt;/priority&gt;&lt;rest_method/&gt;&lt;rest_method_text/&gt;&lt;rest_service/&gt;&lt;rest_service_text/&gt;&lt;rest_variables/&gt;&lt;role_conditions/&gt;&lt;script&gt;&lt;![CDATA[(function executeRule(current, previous /*null when async*/) {
+    
+    // Check if trying to resolve without root cause documentation
+    if (current.state == '6' &amp;&amp; current.u_root_cause_analysis == '') {
+        // State 6 = Resolved
+        
+        gs.addErrorMessage('Cannot resolve incident without documenting Root Cause Analysis');
+        current.state = previous.state; // Revert to previous state
+        current.setAbortAction(true); // Prevent save
+    }
+    
+})(current, previous);
+]]&gt;&lt;/script&gt;&lt;sys_class_name&gt;sys_script&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2025-11-18 03:14:00&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;e06486918351b210da1b9730ceaad300&lt;/sys_id&gt;&lt;sys_mod_count&gt;3&lt;/sys_mod_count&gt;&lt;sys_name&gt;Prevent Closure Without Root Cause&lt;/sys_name&gt;&lt;sys_overrides/&gt;&lt;sys_package display_value="Global" source="global"&gt;global&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Global"&gt;global&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_script_e06486918351b210da1b9730ceaad300&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2025-11-18 23:43:56&lt;/sys_updated_on&gt;&lt;template/&gt;&lt;when&gt;before&lt;/when&gt;&lt;/sys_script&gt;&lt;sys_translated_text action="delete_multiple" query="documentkey=e06486918351b210da1b9730ceaad300"/&gt;&lt;sys_es_latest_script action="INSERT_OR_UPDATE"&gt;&lt;id&gt;e06486918351b210da1b9730ceaad300&lt;/id&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2025-11-18 03:14:00&lt;/sys_created_on&gt;&lt;sys_id&gt;7c354e9d839d7210da1b9730ceaad320&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2025-11-18 03:14:00&lt;/sys_updated_on&gt;&lt;table&gt;sys_script&lt;/table&gt;&lt;use_es_latest&gt;true&lt;/use_es_latest&gt;&lt;/sys_es_latest_script&gt;&lt;/record_update&gt;</payload>
+<payload_hash>245339830</payload_hash>
+<remote_update_set display_value="Portfolio #1 - Advanced Incident Management">cdd8255a83197a10da1b9730ceaad33b</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2025-11-21 03:43:58</sys_created_on>
+<sys_id>85d8255a83197a10da1b9730ceaad340</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>19a995a7ec90000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2025-11-21 03:43:58</sys_updated_on>
+<table>incident</table>
+<target_name>Prevent Closure Without Root Cause</target_name>
+<type>Business Rule</type>
+<update_domain>global</update_domain>
+<update_guid>99be9a6dbe9136101484508b11d44dec</update_guid>
+<update_guid_history>99be9a6dbe9136101484508b11d44dec:245339830,2845866dbbddf210893329b41bbde2e0:688395233,a1aacb599b59b210c7855ea695d22941:229219871,09354a516751b210e70e5e3d0b2be6e7:245339830</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_ws_definition_b195de0683ddf610da1b9730ceaad3f2</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ws_definition"><sys_ws_definition action="INSERT_OR_UPDATE"><active>true</active><base_uri>/api/1869994/create_incident_from_alert</base_uri><consumes>application/json,application/xml,text/xml</consumes><consumes_customized>false</consumes_customized><default_version>No active default version</default_version><doc_link/><enforce_acl>9ef8bc918733320025fbd1a936cb0bdd</enforce_acl><is_versioned>false</is_versioned><name>Create Incident from Alert</name><namespace>1869994</namespace><produces>application/json,application/xml,text/xml</produces><produces_customized>false</produces_customized><service_id>create_incident_from_alert</service_id><short_description/><sys_class_name>sys_ws_definition</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-11-20 12:21:34</sys_created_on><sys_id>b195de0683ddf610da1b9730ceaad3f2</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Create Incident from Alert</sys_name><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sys_ws_definition_b195de0683ddf610da1b9730ceaad3f2</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-11-20 12:21:34</sys_updated_on></sys_ws_definition></record_update>]]></payload>
+<payload_hash>524227660</payload_hash>
+<remote_update_set display_value="Portfolio #1 - Advanced Incident Management">cdd8255a83197a10da1b9730ceaad33b</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2025-11-21 03:43:58</sys_created_on>
+<sys_id>89d8255a83197a10da1b9730ceaad341</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>19aa1367e100000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2025-11-21 03:43:58</sys_updated_on>
+<table/>
+<target_name>Create Incident from Alert</target_name>
+<type>Scripted REST API</type>
+<update_domain>global</update_domain>
+<update_guid>55b5da863addf6109b7f98d67ff139d4</update_guid>
+<update_guid_history>55b5da863addf6109b7f98d67ff139d4:524227660</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_report_bc1c92c283113a10da1b9730ceaad34a</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_report"><sys_report action="INSERT_OR_UPDATE"><active>true</active><additional_groupby/><aggregate>COUNT</aggregate><aggregation_source>no_override</aggregation_source><allow_data_label_overlap>false</allow_data_label_overlap><apply_alias>false</apply_alias><axis_max_color display_value="UI14 Blue Light">b0d449b3d7332100fa6c0c12ce610383</axis_max_color><axis_min_color display_value="White">65b303c7a9fe3dba00629aff95ee3597</axis_min_color><bar_unstack>false</bar_unstack><calendar/><chart_background_color/><chart_border_color/><chart_border_radius>0</chart_border_radius><chart_border_width>1</chart_border_width><chart_height>450</chart_height><chart_size>large</chart_size><chart_subtitle/><chart_subtitle_color/><chart_subtitle_size>14</chart_subtitle_size><chart_subtitle_style>normal</chart_subtitle_style><chart_title/><chart_title_color display_value="Black">65b30218a9fe3dba0120df8611520d97</chart_title_color><chart_title_size>16</chart_title_size><chart_title_style>normal</chart_title_style><chart_title_x_position>0</chart_title_x_position><chart_title_y_position>0</chart_title_y_position><chart_width>600</chart_width><color display_value="Default Color">de699435d7033100b4964ebfae610331</color><color_palette display_value="Default UI14">aa558ab3d7732100fa6c0c12ce610377</color_palette><colors/><column/><compute_percent>aggregate</compute_percent><content/><created_by_user display_value="System Administrator">6816f79cc0a8016401c5a33be04be441</created_by_user><custom_chart_size>false</custom_chart_size><custom_chart_title_position>false</custom_chart_title_position><custom_config>{"transforms":[{"transform":{"transform":"Reference","name":"chart-subjects"}}]}</custom_config><decimal_precision>2</decimal_precision><description/><direction>minimize</direction><display_column_lines>false</display_column_lines><display_grid>false</display_grid><display_row_lines>false</display_row_lines><donut_width_percent>30</donut_width_percent><end_time/><exp_report_attrs>true</exp_report_attrs><field>category</field><field_list>number,opened_at,short_description,caller_id,priority,state,category,assignment_group,assigned_to,sys_updated_on,sys_updated_by</field_list><filter/><formatting_configuration>{"table":"incident","stringFormattingProperties":{},"durationFormattingProperties":{},"dateFormattingProperties":{},"numberFormattingProperties":{}}</formatting_configuration><from/><funnel_neck_percent>30</funnel_neck_percent><gauge_autoscale>true</gauge_autoscale><group/><import_table/><interval>year</interval><is_published>false</is_published><is_real_time>false</is_real_time><is_scheduled>false</is_scheduled><legend_align_columns>true</legend_align_columns><legend_background_color/><legend_border_color/><legend_border_radius>0</legend_border_radius><legend_border_width>1</legend_border_width><legend_horizontal_alignment>center</legend_horizontal_alignment><legend_items_left_align>false</legend_items_left_align><legend_vertical_alignment>bottom</legend_vertical_alignment><list_ui_view/><location_field/><lower_limit/><map display_value="World">93b8a3a2d7101200bd4a4ebfae61033a</map><map_source/><no_bulk_migration>false</no_bulk_migration><orderby_list/><other_threshold>-2</other_threshold><others>true</others><page_hdrftr/><pivot_expanded>true</pivot_expanded><report_drilldown/><report_source/><roles/><row/><sc_groupby_item_id/><sc_groupby_variable_id/><sc_stackby_item_id/><sc_stackby_variable_id/><score_color display_value="Black">65b30218a9fe3dba0120df8611520d97</score_color><series_name_text/><set_color>one_color</set_color><show_chart_border>false</show_chart_border><show_chart_data_label>false</show_chart_data_label><show_chart_title>report</show_chart_title><show_chart_total>false</show_chart_total><show_data_label_position_middle>false</show_data_label_position_middle><show_empty>false</show_empty><show_geographical_label>false</show_geographical_label><show_legend>true</show_legend><show_legend_border>false</show_legend_border><show_marker>false</show_marker><show_zero>false</show_zero><source_type>table</source_type><start_time/><style_config/><sumfield/><sys_class_name>sys_report</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-11-20 12:49:23</sys_created_on><sys_id>bc1c92c283113a10da1b9730ceaad34a</sys_id><sys_mod_count>2</sys_mod_count><sys_name>Incident Trend Report</sys_name><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sys_report_bc1c92c283113a10da1b9730ceaad34a</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-11-20 13:03:55</sys_updated_on><table>incident</table><title>Incident Trend Report</title><title_horizontal_alignment>center</title_horizontal_alignment><title_vertical_alignment>top</title_vertical_alignment><to/><trend_field/><type>bar</type><upper_limit/><use_color_heatmap>false</use_color_heatmap><use_null_in_trend>false</use_null_in_trend><user>6816f79cc0a8016401c5a33be04be441</user><x_axis_allow_decimals>true</x_axis_allow_decimals><x_axis_display_grid>false</x_axis_display_grid><x_axis_grid_color display_value="LightGrey">65b30308a9fe3dba01ebaa03e87e7cd3</x_axis_grid_color><x_axis_grid_dotted>false</x_axis_grid_dotted><x_axis_grid_width>1</x_axis_grid_width><x_axis_label_bold>false</x_axis_label_bold><x_axis_label_color/><x_axis_label_size>11</x_axis_label_size><x_axis_label_tilt>0</x_axis_label_tilt><x_axis_opposite>false</x_axis_opposite><x_axis_title/><x_axis_title_bold>true</x_axis_title_bold><x_axis_title_color display_value="Black">65b30218a9fe3dba0120df8611520d97</x_axis_title_color><x_axis_title_size>12</x_axis_title_size><y_axis_allow_decimals>true</y_axis_allow_decimals><y_axis_display_grid>true</y_axis_display_grid><y_axis_from/><y_axis_grid_color display_value="LightGrey">65b30308a9fe3dba01ebaa03e87e7cd3</y_axis_grid_color><y_axis_grid_dotted>false</y_axis_grid_dotted><y_axis_grid_width>1</y_axis_grid_width><y_axis_label_bold>false</y_axis_label_bold><y_axis_label_color/><y_axis_label_size>11</y_axis_label_size><y_axis_label_tilt>0</y_axis_label_tilt><y_axis_opposite>false</y_axis_opposite><y_axis_title/><y_axis_title_bold>true</y_axis_title_bold><y_axis_title_color display_value="Black">65b30218a9fe3dba0120df8611520d97</y_axis_title_color><y_axis_title_size>12</y_axis_title_size><y_axis_to/></sys_report></record_update>]]></payload>
+<payload_hash>-2004521594</payload_hash>
+<remote_update_set display_value="Portfolio #1 - Advanced Incident Management">cdd8255a83197a10da1b9730ceaad33b</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2025-11-21 03:43:58</sys_created_on>
+<sys_id>8dd8255a83197a10da1b9730ceaad33d</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>19aa15d445a0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2025-11-21 03:43:58</sys_updated_on>
+<table>incident</table>
+<target_name>Incident Trend Report</target_name>
+<type>Report</type>
+<update_domain>global</update_domain>
+<update_guid>756fd64aea113a10b6a4b8880d21ee0e</update_guid>
+<update_guid_history>756fd64aea113a10b6a4b8880d21ee0e:-2004521594,99ac16067a113a10c81479611082263e:-2004521594,341c92c272113a1077ebd5dd2f6e926f:1421998338</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_script_4f8682158351b210da1b9730ceaad318</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update sys_domain="global" table="sys_script"&gt;&lt;sys_script action="INSERT_OR_UPDATE"&gt;&lt;abort_action&gt;false&lt;/abort_action&gt;&lt;access&gt;package_private&lt;/access&gt;&lt;action_delete&gt;false&lt;/action_delete&gt;&lt;action_insert&gt;true&lt;/action_insert&gt;&lt;action_query&gt;false&lt;/action_query&gt;&lt;action_update&gt;true&lt;/action_update&gt;&lt;active&gt;false&lt;/active&gt;&lt;add_message&gt;false&lt;/add_message&gt;&lt;advanced&gt;true&lt;/advanced&gt;&lt;change_fields&gt;false&lt;/change_fields&gt;&lt;client_callable&gt;false&lt;/client_callable&gt;&lt;collection&gt;incident&lt;/collection&gt;&lt;condition/&gt;&lt;description/&gt;&lt;execute_function&gt;false&lt;/execute_function&gt;&lt;filter_condition/&gt;&lt;is_rest&gt;false&lt;/is_rest&gt;&lt;message/&gt;&lt;name&gt;Auto-Calculate Affected Users&lt;/name&gt;&lt;order&gt;100&lt;/order&gt;&lt;priority&gt;100&lt;/priority&gt;&lt;rest_method/&gt;&lt;rest_method_text/&gt;&lt;rest_service/&gt;&lt;rest_service_text/&gt;&lt;rest_variables/&gt;&lt;role_conditions/&gt;&lt;script&gt;&lt;![CDATA[(function executeRule(current, previous /*null when async*/) {
+    
+    // If a Configuration Item (CI) is linked, calculate affected users
+    if (!current.cmdb_ci.nil()) {
+        
+        var ci = current.cmdb_ci.getRefRecord();
+        var affectedCount = 0;
+
+		
+        
+        // Check CI type and estimate impact
+        if (ci.sys_class_name == 'cmdb_ci_server') {
+            affectedCount = 50; // Server affects ~50 users
+        } else if (ci.sys_class_name == 'cmdb_ci_computer') {
+            affectedCount = 100; // Network device affects ~100 users
+        } else if (ci.sys_class_name == 'cmdb_ci_netgear') {
+            affectedCount = 1; // Single workstation
+        } else {
+            affectedCount = 10; // Default estimate
+        }
+        
+        // Update resolution impact score
+        current.u_resolution_impact_score = affectedCount;
+        
+        // Auto-adjust priority if many users affected
+        if (affectedCount &gt;= 100 &amp;&amp; current.priority &gt; 2) {
+            current.priority = 2; // Escalate to High
+            gs.addInfoMessage('Priority adjusted due to high user impact (' + affectedCount + ' users)');
+        }
+    }
+    
+})(current, previous);
+]]&gt;&lt;/script&gt;&lt;sys_class_name&gt;sys_script&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2025-11-18 03:21:53&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;4f8682158351b210da1b9730ceaad318&lt;/sys_id&gt;&lt;sys_mod_count&gt;6&lt;/sys_mod_count&gt;&lt;sys_name&gt;Auto-Calculate Affected Users&lt;/sys_name&gt;&lt;sys_overrides/&gt;&lt;sys_package display_value="Global" source="global"&gt;global&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Global"&gt;global&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_script_4f8682158351b210da1b9730ceaad318&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2025-11-20 03:57:23&lt;/sys_updated_on&gt;&lt;template/&gt;&lt;when&gt;before&lt;/when&gt;&lt;/sys_script&gt;&lt;sys_translated_text action="delete_multiple" query="documentkey=4f8682158351b210da1b9730ceaad318"/&gt;&lt;sys_es_latest_script action="INSERT_OR_UPDATE"&gt;&lt;id&gt;4f8682158351b210da1b9730ceaad318&lt;/id&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2025-11-18 03:21:52&lt;/sys_created_on&gt;&lt;sys_id&gt;d4078a958351b210da1b9730ceaad3fb&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2025-11-18 03:21:52&lt;/sys_updated_on&gt;&lt;table&gt;sys_script&lt;/table&gt;&lt;use_es_latest&gt;true&lt;/use_es_latest&gt;&lt;/sys_es_latest_script&gt;&lt;/record_update&gt;</payload>
+<payload_hash>-943032543</payload_hash>
+<remote_update_set display_value="Portfolio #1 - Advanced Incident Management">cdd8255a83197a10da1b9730ceaad33b</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2025-11-21 03:43:58</sys_created_on>
+<sys_id>c1d8255a83197a10da1b9730ceaad33e</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>19a9f68e6830000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2025-11-21 03:43:58</sys_updated_on>
+<table>incident</table>
+<target_name>Auto-Calculate Affected Users</target_name>
+<type>Business Rule</type>
+<update_domain>global</update_domain>
+<update_guid>b342e8c6bd51f610ea3b56032fa376e2</update_guid>
+<update_guid_history>b342e8c6bd51f610ea3b56032fa376e2:-943032543,12eb98ca6d11f610c26e0c165b4db2fa:-93363411,49a833a97d5d361084dde9e1658789ba:-1908497664,7ea13b2de01d3610450a0262ae1fa0bc:795920326,dd51332d0a1d36101e4419f4a6563c32:761108777,06af2f29be1d361052256fa792508193:-502949508,5007c6d53e51b210169ea8445cd8fe34:-544993260</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_script_client_04a84e998351b210da1b9730ceaad396</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update sys_domain="global" table="sys_script_client"&gt;&lt;sys_script_client action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;applies_extended&gt;false&lt;/applies_extended&gt;&lt;condition/&gt;&lt;description/&gt;&lt;field&gt;category&lt;/field&gt;&lt;global&gt;true&lt;/global&gt;&lt;isolate_script&gt;true&lt;/isolate_script&gt;&lt;messages/&gt;&lt;name&gt;Show Fields Based on Category&lt;/name&gt;&lt;order/&gt;&lt;script&gt;&lt;![CDATA[function onChange(control, oldValue, newValue, isLoading) {
+    if (isLoading || newValue == '') {
+        return;
+    }
+    
+    // Show/hide fields based on category
+    if (newValue == 'hardware') {
+        // Show hardware-related fields
+        g_form.setDisplay('cmdb_ci', true);
+        g_form.setMandatory('cmdb_ci', true);
+        g_form.addInfoMessage('Please select the affected hardware Configuration Item');
+    } else if (newValue == 'software') {
+        // Show software-related fields
+        g_form.setDisplay('cmdb_ci', true);
+        g_form.setMandatory('cmdb_ci', false);
+    } else {
+        // Hide CI field for other categories
+        g_form.setDisplay('cmdb_ci', false);
+        g_form.setMandatory('cmdb_ci', false);
+    }
+}
+]]&gt;&lt;/script&gt;&lt;sys_class_name&gt;sys_script_client&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2025-11-18 03:34:36&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;04a84e998351b210da1b9730ceaad396&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_name&gt;Show Fields Based on Category&lt;/sys_name&gt;&lt;sys_overrides/&gt;&lt;sys_package display_value="Global" source="global"&gt;global&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Global"&gt;global&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_script_client_04a84e998351b210da1b9730ceaad396&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2025-11-18 03:34:36&lt;/sys_updated_on&gt;&lt;table&gt;incident&lt;/table&gt;&lt;type&gt;onChange&lt;/type&gt;&lt;ui_type&gt;0&lt;/ui_type&gt;&lt;view/&gt;&lt;/sys_script_client&gt;&lt;/record_update&gt;</payload>
+<payload_hash>1615015512</payload_hash>
+<remote_update_set display_value="Portfolio #1 - Advanced Incident Management">cdd8255a83197a10da1b9730ceaad33b</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2025-11-21 03:43:58</sys_created_on>
+<sys_id>c5d8255a83197a10da1b9730ceaad33f</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>19a950751810000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2025-11-21 03:43:58</sys_updated_on>
+<table>incident</table>
+<target_name>Show Fields Based on Category</target_name>
+<type>Client Script</type>
+<update_domain>global</update_domain>
+<update_guid>22e9065dbf51b210830abad2e9e34a3e</update_guid>
+<update_guid_history>22e9065dbf51b210830abad2e9e34a3e:1615015512</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_script_include_4dbd3f71835db610da1b9730ceaad364</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="sys_script_include"&gt;&lt;sys_script_include action="INSERT_OR_UPDATE"&gt;&lt;access&gt;package_private&lt;/access&gt;&lt;active&gt;true&lt;/active&gt;&lt;api_name&gt;global.IncidentHandler&lt;/api_name&gt;&lt;caller_access/&gt;&lt;client_callable&gt;false&lt;/client_callable&gt;&lt;description/&gt;&lt;mobile_callable&gt;true&lt;/mobile_callable&gt;&lt;name&gt;IncidentHandler&lt;/name&gt;&lt;sandbox_callable&gt;true&lt;/sandbox_callable&gt;&lt;script&gt;&lt;![CDATA[var IncidentHandler = Class.create();
+IncidentHandler.prototype = {
+    initialize: function() {
+        // Log when script include is initialized
+        gs.info('IncidentUtils initialized');
+    },
+    
+    calculateAffectedUsers: function(ciSysId) {
+        // Log function entry
+        gs.info('calculateAffectedUsers called with ciSysId: ' + ciSysId);
+        
+        if (!ciSysId) {
+            gs.warn('calculateAffectedUsers: No CI sys_id provided');
+            return 0;
+        }
+        
+        var ci = new GlideRecord('cmdb_ci');
+        if (!ci.get(ciSysId)) {
+            gs.error('calculateAffectedUsers: CI not found for sys_id: ' + ciSysId);
+            return 0;
+        }
+        
+        var affectedCount = 0;
+        
+        switch(ci.sys_class_name.toString()) {
+            case 'cmdb_ci_server':
+                affectedCount = 50;
+                gs.debug('CI is a server, affected users: 50');
+                break;
+            case 'cmdb_ci_netgear':
+                affectedCount = 10;
+                gs.debug('CI is network device, affected users: 100');
+                break;
+            case 'cmdb_ci_computer':
+                affectedCount = 100;
+                gs.debug('CI is a computer, affected users: 1');
+                break;
+            default:
+                affectedCount = 10;
+                gs.debug('CI is other type, affected users: 10 (default)');
+        }
+        
+        // Log result
+        gs.info('calculateAffectedUsers returning: ' + affectedCount);
+        
+        return affectedCount;
+    },
+    
+    calculateSLA: function(impact, urgency) {
+        gs.info('calculateSLA called - Impact: ' + impact + ', Urgency: ' + urgency);
+        
+        var priority = this._calculatePriority(impact, urgency);
+        gs.debug('Calculated priority: ' + priority);
+        
+        var slaHours;
+        switch(priority) {
+            case 1: 
+                slaHours = 4;
+                gs.debug('Priority 1: SLA = 4 hours');
+                break;
+            case 2: 
+                slaHours = 8;
+                gs.debug('Priority 2: SLA = 8 hours');
+                break;
+            case 3: 
+                slaHours = 24;
+                gs.debug('Priority 3: SLA = 24 hours');
+                break;
+            case 4: 
+                slaHours = 48;
+                gs.debug('Priority 4: SLA = 48 hours');
+                break;
+            default: 
+                slaHours = 72;
+                gs.debug('Default: SLA = 72 hours');
+        }
+        
+        gs.info('calculateSLA returning: ' + slaHours + ' hours');
+        return slaHours;
+    },
+    
+    _calculatePriority: function(impact, urgency) {
+        gs.debug('_calculatePriority - Impact: ' + impact + ', Urgency: ' + urgency);
+        
+        var impactNum = parseInt(impact);
+        var urgencyNum = parseInt(urgency);
+        
+        var priority;
+        if (impactNum == 1 &amp;&amp; urgencyNum == 1) {
+            priority = 1;
+        } else if ((impactNum == 1 &amp;&amp; urgencyNum == 2) || (impactNum == 2 &amp;&amp; urgencyNum == 1)) {
+            priority = 2;
+        } else if (impactNum == 1 &amp;&amp; urgencyNum == 3) {
+            priority = 2;
+        } else if (impactNum == 2 &amp;&amp; urgencyNum == 2) {
+            priority = 3;
+        } else {
+            priority = 4;
+        }
+        
+        gs.debug('_calculatePriority returning: ' + priority);
+        return priority;
+    },
+    
+    type: 'IncidentHandler'
+};
+]]&gt;&lt;/script&gt;&lt;sys_class_name&gt;sys_script_include&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2025-11-20 03:15:57&lt;/sys_created_on&gt;&lt;sys_id&gt;4dbd3f71835db610da1b9730ceaad364&lt;/sys_id&gt;&lt;sys_mod_count&gt;5&lt;/sys_mod_count&gt;&lt;sys_name&gt;IncidentHandler&lt;/sys_name&gt;&lt;sys_package display_value="Global" source="global"&gt;global&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Global"&gt;global&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_script_include_4dbd3f71835db610da1b9730ceaad364&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2025-11-20 09:01:36&lt;/sys_updated_on&gt;&lt;/sys_script_include&gt;&lt;sys_es_latest_script action="INSERT_OR_UPDATE"&gt;&lt;id&gt;4dbd3f71835db610da1b9730ceaad364&lt;/id&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2025-11-20 03:15:56&lt;/sys_created_on&gt;&lt;sys_id&gt;30d850468311f610da1b9730ceaad3da&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2025-11-20 03:15:56&lt;/sys_updated_on&gt;&lt;table&gt;sys_script_include&lt;/table&gt;&lt;use_es_latest&gt;true&lt;/use_es_latest&gt;&lt;/sys_es_latest_script&gt;&lt;/record_update&gt;</payload>
+<payload_hash>-901576807</payload_hash>
+<remote_update_set display_value="Portfolio #1 - Advanced Incident Management">cdd8255a83197a10da1b9730ceaad33b</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2025-11-21 03:43:58</sys_created_on>
+<sys_id>c9d8255a83197a10da1b9730ceaad340</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>19aa07f6b1c0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2025-11-21 03:43:58</sys_updated_on>
+<table/>
+<target_name>IncidentHandler</target_name>
+<type>Script Include</type>
+<update_domain>global</update_domain>
+<update_guid>d0f7ad8e6c59f6105f3178a875f89c65</update_guid>
+<update_guid_history>d0f7ad8e6c59f6105f3178a875f89c65:-901576807,e2fc0d0a1f95f6100195580ab92c38f0:-1799803058,aa6a0d06f295f610ac311d78dd9e90e1:9106377,2301f4067fd1f6105ee9c99b835089c2:1286971803,7c50b482d0d1f61077b22012c6c91fd1:273121530,1dd890461b11f610f9792811634da44e:-2121094136</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Global">global</application>
+<category>customer</category>
+<comments/>
+<name>sys_ws_definition_f3bca10a8399f610da1b9730ceaad3f4</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ws_definition"><sys_ws_definition action="INSERT_OR_UPDATE"><active>true</active><base_uri>/api/1869994/incident_management_api</base_uri><consumes>application/json,application/xml,text/xml</consumes><consumes_customized>false</consumes_customized><default_version>No active default version</default_version><doc_link/><enforce_acl>9ef8bc918733320025fbd1a936cb0bdd</enforce_acl><is_versioned>false</is_versioned><name>Incident Management API</name><namespace>1869994</namespace><produces>application/json,application/xml,text/xml</produces><produces_customized>false</produces_customized><service_id>incident_management_api</service_id><short_description/><sys_class_name>sys_ws_definition</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-11-20 10:48:41</sys_created_on><sys_id>f3bca10a8399f610da1b9730ceaad3f4</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Incident Management API</sys_name><sys_package display_value="Global" source="global">global</sys_package><sys_policy/><sys_scope display_value="Global">global</sys_scope><sys_update_name>sys_ws_definition_f3bca10a8399f610da1b9730ceaad3f4</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-11-20 10:48:41</sys_updated_on></sys_ws_definition></record_update>]]></payload>
+<payload_hash>1512624722</payload_hash>
+<remote_update_set display_value="Portfolio #1 - Advanced Incident Management">cdd8255a83197a10da1b9730ceaad33b</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2025-11-21 03:43:58</sys_created_on>
+<sys_id>cdd8255a83197a10da1b9730ceaad341</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>19aa0e176e70000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2025-11-21 03:43:58</sys_updated_on>
+<table/>
+<target_name>Incident Management API</target_name>
+<type>Scripted REST API</type>
+<update_domain>global</update_domain>
+<update_guid>f870068e621df610334c50df8803f1c0</update_guid>
+<update_guid_history>f870068e621df610334c50df8803f1c0:1512624722</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+</unload>
